@@ -1861,5 +1861,72 @@
       "revenue_growth": "1.032",
       "peg_ratio": "0.19"
     }
+  },
+  {
+    "schema_version": 2,
+    "methodology_version": "canary-opinion-v3",
+    "date": "2026-11-29T02:47:49.630450+00:00",
+    "score": 64,
+    "status": "YELLOW",
+    "confidence": "MEDIUM",
+    "thesis": "YELLOW — Elevated fragility over the next 6–12 months. Nvidia's sharp selloff shows how vulnerable the AI trade is to repricing in a single bellwether. Strong revenue growth and moderate reported valuations limit the case for a broader sector drawdown or a material infrastructure spending slowdown.",
+    "reasoning": "Nvidia fell 29.57% over 20 sessions with 127.54% annualized realized volatility, while Microsoft and Alphabet fell 6.85% and 3.12%, respectively. That is a severe single-stock selloff, not evidence by itself of a sector-wide 20% drawdown. Nvidia's 3.09% five-session rebound and the lone article's bullish framing temper the negative monthly price action. Nvidia's reported 9.1x forward P/E and 103.2% year-over-year revenue growth suggest the selloff is not simply a correction of a visibly stretched multiple, though a low forward multiple offers less protection if earnings estimates fall. Microsoft and Alphabet also show positive revenue growth and reported forward multiples near 20x and 18x. The article's reported rise in multi-agent deployment from 6% to 25% suggests a potential source of inference demand, but it is not independently corroborated and does not establish paid usage, realized ROI, or infrastructure utilization. The snapshot does not directly establish current hardware order trends, capex efficiency, or the extent of debt and vendor financing. The market and earnings data support a directional assessment, but the evidence for a spending slowdown is indirect.",
+    "risk_factors": [
+      "Concentration in Nvidia makes the AI trade sensitive to a single supplier's guidance; its steep decline and high volatility show how quickly investors can reprice that exposure.",
+      "Reported deployment growth does not show whether enterprises earn enough on AI to sustain spending. Security and governance constraints may slow rollouts or limit usage.",
+      "Capex returns and financing structures remain unverified. If utilization or monetization disappoints, buyers could slow new commitments even as adoption rises."
+    ],
+    "stabilizing_factors": [
+      "Nvidia's 103.2% year-over-year revenue growth indicates strong realized sales, even though it does not establish future order strength.",
+      "Microsoft and Alphabet posted revenue growth of 18.8% and 24.7%, respectively, and their 20-session declines were much smaller than Nvidia's.",
+      "Reported forward multiples are not visibly stretched on current estimates, and the supplied evidence shows no confirmed order cancellations, capex cuts, or financing stress."
+    ],
+    "change": {
+      "previous_score": 64,
+      "delta": 0,
+      "explanation": "Unchanged at 64. Nvidia's short-term rebound does not erase the concentration risk exposed by its 20-session selloff, and the deployment report does not resolve the ROI gap. Strong revenue growth and moderate reported multiples still offset those risks, with no new evidence of broader contagion or material capex retrenchment."
+    },
+    "data_quality": {
+      "state": "complete",
+      "market_data_complete": true,
+      "fetched_articles": 1,
+      "fresh_articles": 1,
+      "freshness_window_hours": 48
+    },
+    "model": {
+      "requested": "~openai/gpt-latest",
+      "resolved": "openai/gpt-6.2-sol"
+    },
+    "metrics": {
+      "NVDA_price": 150.49,
+      "NVDA_5d_return_pct": 3.09,
+      "NVDA_20d_return_pct": -29.57,
+      "NVDA_realized_vol_20d_pct": 127.54,
+      "NVDA_pe_ratio": 16.04371,
+      "NVDA_forward_pe": 9.06278,
+      "NVDA_revenue_growth": 1.032,
+      "NVDA_peg_ratio": 0.19,
+      "MSFT_price": 492.85,
+      "MSFT_5d_return_pct": -1.09,
+      "MSFT_20d_return_pct": -6.85,
+      "MSFT_realized_vol_20d_pct": 38.57,
+      "MSFT_pe_ratio": 25.72286,
+      "MSFT_forward_pe": 20.342325,
+      "MSFT_revenue_growth": 0.188,
+      "MSFT_peg_ratio": 1.56,
+      "GOOGL_price": 274.96,
+      "GOOGL_5d_return_pct": 0.84,
+      "GOOGL_20d_return_pct": -3.12,
+      "GOOGL_realized_vol_20d_pct": 38.28,
+      "GOOGL_pe_ratio": 14.358224,
+      "GOOGL_forward_pe": 17.97432,
+      "GOOGL_revenue_growth": 0.247,
+      "GOOGL_peg_ratio": 0.49,
+      "market_sentiment": "MIXED",
+      "top_headline": "SKYY: Sell-Off Overlooks AI's Broadening Into Cloud And Cybersecurity",
+      "nvda_pe": "16.04371",
+      "revenue_growth": "1.032",
+      "peg_ratio": "0.19"
+    }
   }
 ]
