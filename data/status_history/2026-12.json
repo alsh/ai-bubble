@@ -266,5 +266,72 @@
       "revenue_growth": "1.032",
       "peg_ratio": "0.17"
     }
+  },
+  {
+    "schema_version": 2,
+    "methodology_version": "canary-opinion-v3",
+    "date": "2026-12-05T03:20:37.084571+00:00",
+    "score": 61,
+    "status": "YELLOW",
+    "confidence": "MEDIUM",
+    "thesis": "YELLOW — Elevated fragility over the next 6–12 months. Nvidia’s sharp drawdown exposes the risk of a concentrated AI trade, and uneven evidence of customer returns leaves infrastructure spending vulnerable to tighter budgets. Strong reported revenue growth and modest forward multiples argue against calling a sector-wide bust.",
+    "reasoning": "Nvidia fell 23.44% over 20 sessions, with 126.53% annualized realized volatility. That is a correction in a bellwether, not evidence of a 20% sector drawdown. Microsoft fell 15.87% over the same period, while Alphabet gained 1.00%, making the observed tape mixed. Nvidia’s 103.2% year-over-year quarterly revenue growth supports the case for strong recent hardware demand, but does not establish that orders or lead times are holding up. Forward P/Es of 8.4x for Nvidia and about 18.6–18.7x for Microsoft and Alphabet do not show broad valuation excess on their face, though that cushion depends on earnings estimates holding. The adoption reports show real deployments, but they do not establish that customer returns are broad enough to justify infrastructure commitments. Neither report directly addresses capex, financing, or hardware orders, so the evidence supports a directional assessment rather than a call that spending is already slowing.",
+    "risk_factors": [
+      "Nvidia’s selloff and Microsoft’s weakness show how quickly repricing can spread across a trade concentrated in a few large companies.",
+      "ScienceSoft’s vendor-sponsored insurance report says only 11% of insurers have a very clear understanding of AI ROI and 42% have not measured outcomes. If buyers cannot verify returns, pilots may not translate into recurring spending.",
+      "Lower forward multiples offer less protection if earnings estimates fall. The supplied evidence does not establish how much infrastructure spending depends on debt, vendor financing, or continued access to outside capital."
+    ],
+    "stabilizing_factors": [
+      "Reported quarterly revenue rose 103.2% year over year at Nvidia, 18.8% at Microsoft, and 24.7% at Alphabet. These are company-wide figures, but they show no broad revenue breakdown across the three names.",
+      "The insurance report documents production deployments as well as pilots. Ardent Health’s reported 90% utilization and 3x ROI offer a positive example, though the supplied summary does not provide enough detail to judge how broadly it applies.",
+      "Alphabet’s positive returns over both five and 20 sessions and the three companies’ modest headline forward multiples temper the case for a generalized unwind."
+    ],
+    "change": {
+      "previous_score": 61,
+      "delta": 0,
+      "explanation": "Unchanged from 61. The current evidence still shows sharp repricing in key names and uneven measurement of buyer ROI, offset by strong reported revenue growth, modest headline valuations, and some evidence of productive deployments. It does not establish either a broad spending pullback or a broad improvement in customer returns that would warrant moving the score."
+    },
+    "data_quality": {
+      "state": "complete",
+      "market_data_complete": true,
+      "fetched_articles": 2,
+      "fresh_articles": 2,
+      "freshness_window_hours": 48
+    },
+    "model": {
+      "requested": "~openai/gpt-latest",
+      "resolved": "openai/gpt-6.2-sol"
+    },
+    "metrics": {
+      "NVDA_price": 138.81,
+      "NVDA_5d_return_pct": -7.61,
+      "NVDA_20d_return_pct": -23.44,
+      "NVDA_realized_vol_20d_pct": 126.53,
+      "NVDA_pe_ratio": 14.909774,
+      "NVDA_forward_pe": 8.359389,
+      "NVDA_revenue_growth": 1.032,
+      "NVDA_peg_ratio": 0.17,
+      "MSFT_price": 450.0,
+      "MSFT_5d_return_pct": -8.69,
+      "MSFT_20d_return_pct": -15.87,
+      "MSFT_realized_vol_20d_pct": 26.24,
+      "MSFT_pe_ratio": 23.486431,
+      "MSFT_forward_pe": 18.573696,
+      "MSFT_revenue_growth": 0.188,
+      "MSFT_peg_ratio": 1.48,
+      "GOOGL_price": 285.39,
+      "GOOGL_5d_return_pct": 3.79,
+      "GOOGL_20d_return_pct": 1.0,
+      "GOOGL_realized_vol_20d_pct": 46.01,
+      "GOOGL_pe_ratio": 14.902873,
+      "GOOGL_forward_pe": 18.656136,
+      "GOOGL_revenue_growth": 0.247,
+      "GOOGL_peg_ratio": 0.51,
+      "market_sentiment": "MIXED",
+      "top_headline": "ScienceSoft Releases Q3 2026 Insurance AI Trend Watch Report",
+      "nvda_pe": "14.909774",
+      "revenue_growth": "1.032",
+      "peg_ratio": "0.17"
+    }
   }
 ]
