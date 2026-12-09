@@ -534,5 +534,72 @@
       "revenue_growth": "1.032",
       "peg_ratio": "0.17"
     }
+  },
+  {
+    "schema_version": 2,
+    "methodology_version": "canary-opinion-v3",
+    "date": "2026-12-09T06:24:27.314022+00:00",
+    "score": 59,
+    "status": "YELLOW",
+    "confidence": "MEDIUM",
+    "thesis": "YELLOW — Elevated fragility over the next 6–12 months. Nvidia’s selloff exposes the fragility of a concentrated AI trade, while end-user returns remain unverified. Strong reported growth and modest headline valuations make further selective repricing a better-supported concern than a sector-wide drawdown of at least 20% or a material slowdown in AI infrastructure spending.",
+    "reasoning": "All three stocks fell over 20 sessions, but the declines were uneven: Nvidia lost 27.2%, Microsoft 12.4%, and Alphabet 1.2%. Nvidia’s 126.2% annualized realized volatility underscores the severity of the selloff; it does not establish a sector-wide correction. Forward P/Es of 7.8x, 19.7x, and 18.5x, respectively, provide little evidence of broad multiple excess, though Nvidia’s low forward multiple depends on earnings estimates holding up. Nvidia’s 103.2% year-over-year revenue growth supports the case for strong recent hardware demand, but it does not establish that future orders will hold or that buyers are earning adequate returns. The sole Forbes headline flags token costs as an ROI concern, but the supplied excerpt offers no supporting data. Peer fundamentals support the directional assessment; evidence on capex efficiency, financing, and forward hardware demand remains thin.",
+    "risk_factors": [
+      "Nvidia fell 17.0% in five sessions and 27.2% in 20 sessions, showing how quickly stress can build in a key AI infrastructure stock.",
+      "A low forward multiple offers less protection if weaker orders or margins drive earnings estimates down.",
+      "The snapshot does not verify that enterprise AI savings or revenue justify infrastructure spending, or show how much of that spending depends on external or vendor financing."
+    ],
+    "stabilizing_factors": [
+      "Reported year-over-year revenue growth remains strong at Nvidia (103.2%), Microsoft (18.8%), and Alphabet (24.7%), although the latter two figures are company-wide rather than AI-specific.",
+      "Forward earnings multiples are below 20x for all three names, limiting the evidence for a broadly inflated valuation premium.",
+      "Alphabet’s relatively small 20-session decline and Microsoft’s flat five-session performance show that Nvidia’s selloff has not spread uniformly. The supplied evidence does not document broad order cancellations, capex cuts, or funding freezes."
+    ],
+    "change": {
+      "previous_score": 59,
+      "delta": 0,
+      "explanation": "Unchanged from the prior score of 59. Today’s evidence still shows severe Nvidia-led repricing alongside strong reported growth and modest headline multiples. The ROI headline adds no substantiated change in buyer returns, financing conditions, or spending plans that would warrant moving the score."
+    },
+    "data_quality": {
+      "state": "degraded",
+      "market_data_complete": true,
+      "fetched_articles": 1,
+      "fresh_articles": 0,
+      "freshness_window_hours": 48
+    },
+    "model": {
+      "requested": "~openai/gpt-latest",
+      "resolved": "openai/gpt-6.2-sol"
+    },
+    "metrics": {
+      "NVDA_price": 129.86,
+      "NVDA_5d_return_pct": -16.98,
+      "NVDA_20d_return_pct": -27.2,
+      "NVDA_realized_vol_20d_pct": 126.21,
+      "NVDA_pe_ratio": 14.054113,
+      "NVDA_forward_pe": 7.820404,
+      "NVDA_revenue_growth": 1.032,
+      "NVDA_peg_ratio": 0.16,
+      "MSFT_price": 476.88,
+      "MSFT_5d_return_pct": 0.3,
+      "MSFT_20d_return_pct": -12.36,
+      "MSFT_realized_vol_20d_pct": 30.19,
+      "MSFT_pe_ratio": 24.889353,
+      "MSFT_forward_pe": 19.702724,
+      "MSFT_revenue_growth": 0.188,
+      "MSFT_peg_ratio": 1.43,
+      "GOOGL_price": 284.55,
+      "GOOGL_5d_return_pct": -5.07,
+      "GOOGL_20d_return_pct": -1.17,
+      "GOOGL_realized_vol_20d_pct": 46.02,
+      "GOOGL_pe_ratio": 14.758817,
+      "GOOGL_forward_pe": 18.468649,
+      "GOOGL_revenue_growth": 0.247,
+      "GOOGL_peg_ratio": 0.5,
+      "market_sentiment": "BEARISH",
+      "top_headline": "Token Billing Exposes AI's Missing ROI And Puts Billion-Dollar Bets At Risk",
+      "nvda_pe": "14.054113",
+      "revenue_growth": "1.032",
+      "peg_ratio": "0.16"
+    }
   }
 ]
