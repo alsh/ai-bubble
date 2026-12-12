@@ -736,5 +736,71 @@
       "revenue_growth": "1.032",
       "peg_ratio": "0.15"
     }
+  },
+  {
+    "schema_version": 2,
+    "methodology_version": "canary-opinion-v3",
+    "date": "2026-12-12T11:43:12.040354+00:00",
+    "score": 58,
+    "status": "YELLOW",
+    "confidence": "LOW",
+    "thesis": "YELLOW — Elevated fragility over the next 6–12 months. Nvidia’s selloff shows how quickly a concentrated AI trade can reprice, but a sector-wide drawdown of at least 20% or a material infrastructure spending slowdown is less well supported than further selective repricing.",
+    "reasoning": "All three stocks fell over both five and 20 sessions. Nvidia led the 20-session decline at 23.1%, versus 15.7% for Microsoft and 9.9% for Alphabet, and its annualized 20-session volatility reached 126%. That is clear stress in a key hardware name, not proof of a sector-wide 20% drawdown. Reported forward P/Es of 7.7x, 18.2x and 17.4x, respectively, do not show uniformly stretched valuations, though their support depends on earnings estimates holding. Nvidia’s 103.2% year-over-year quarterly revenue growth indicates strong recent supplier sales, not necessarily durable hardware orders or profitable end-user adoption. The lone news headline raises a question about ROI under token-based billing, but the supplied excerpt contains no substantive evidence on buyer returns, capex efficiency, or financing. The price signal is clear; the operating evidence needed to assess whether it will spill into infrastructure spending is thin.",
+    "risk_factors": [
+      "Concentration around Nvidia and large cloud buyers makes the AI trade sensitive to even a few companies lowering guidance or revising spending plans.",
+      "Strong supplier sales do not establish that customers earn enough on AI deployments to sustain infrastructure spending.",
+      "Low reported forward multiples offer less protection if earnings estimates are cut; the snapshot does not show whether estimates have kept pace with falling prices."
+    ],
+    "stabilizing_factors": [
+      "Reported quarterly revenue grew 103.2% at Nvidia, 18.8% at Microsoft and 24.7% at Alphabet, providing a stronger operating backdrop than the price declines alone suggest.",
+      "The reported forward multiples do not point to broad valuation excess, and the supplied evidence does not document capex cancellations, funding stress, or weakening hardware orders."
+    ],
+    "change": {
+      "previous_score": 59,
+      "delta": -1,
+      "explanation": "Down one point from 59. The prior thesis of selective repricing still fits: today’s selloff keeps fragility elevated, but the reported multiples and revenue growth temper the case for broader deterioration. The small move does not imply that financing or buyer ROI has improved."
+    },
+    "data_quality": {
+      "state": "degraded",
+      "market_data_complete": true,
+      "fetched_articles": 1,
+      "fresh_articles": 0,
+      "freshness_window_hours": 48
+    },
+    "model": {
+      "requested": "~openai/gpt-latest",
+      "resolved": "openai/gpt-6.2-sol"
+    },
+    "metrics": {
+      "NVDA_price": 127.53,
+      "NVDA_5d_return_pct": -8.13,
+      "NVDA_20d_return_pct": -23.14,
+      "NVDA_realized_vol_20d_pct": 125.97,
+      "NVDA_pe_ratio": 13.6981735,
+      "NVDA_forward_pe": 7.658668,
+      "NVDA_revenue_growth": 1.032,
+      "NVDA_peg_ratio": 0.15,
+      "MSFT_price": 439.91,
+      "MSFT_5d_return_pct": -2.24,
+      "MSFT_20d_return_pct": -15.72,
+      "MSFT_realized_vol_20d_pct": 33.03,
+      "MSFT_pe_ratio": 22.959812,
+      "MSFT_forward_pe": 18.157234,
+      "MSFT_revenue_growth": 0.188,
+      "MSFT_peg_ratio": 1.51,
+      "GOOGL_price": 268.85,
+      "GOOGL_5d_return_pct": -5.72,
+      "GOOGL_20d_return_pct": -9.92,
+      "GOOGL_realized_vol_20d_pct": 46.5,
+      "GOOGL_pe_ratio": 14.194826,
+      "GOOGL_forward_pe": 17.449646,
+      "GOOGL_revenue_growth": 0.247,
+      "GOOGL_peg_ratio": 0.5,
+      "market_sentiment": "BEARISH",
+      "top_headline": "Token Billing Exposes AI's Missing ROI And Puts Billion-Dollar Bets At Risk",
+      "nvda_pe": "13.6981735",
+      "revenue_growth": "1.032",
+      "peg_ratio": "0.15"
+    }
   }
 ]
