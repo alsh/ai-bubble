@@ -936,5 +936,72 @@
       "revenue_growth": "1.032",
       "peg_ratio": "0.14"
     }
+  },
+  {
+    "schema_version": 2,
+    "methodology_version": "canary-opinion-v3",
+    "date": "2026-12-15T15:56:09.536857+00:00",
+    "score": 56,
+    "status": "YELLOW",
+    "confidence": "MEDIUM",
+    "thesis": "YELLOW — Elevated fragility over the next 6–12 months. Sharp losses in AI bellwethers and weak visibility into enterprise returns leave the sector vulnerable to further repricing. Strong reported revenue growth and undemanding forward multiples temper the risk, while the evidence does not establish that a sector-wide drawdown of at least 20% or a material infrastructure spending slowdown is underway.",
+    "reasoning": "All three stocks fell over both measurement windows. NVDA's 22.4% 20-session loss is a correction in a key supplier, not proof of a sector-wide drawdown. Forward P/Es of roughly 7.3x for NVDA, 17.7x for MSFT, and 17.2x for GOOGL offer some valuation cushion if earnings estimates hold. NVDA's 103.2% year-over-year quarterly revenue growth supports recent hardware demand, but it does not establish future order strength. The adoption reports point to real productivity gains without showing that those gains cover full deployment and operating costs or justify infrastructure spending. The news provides no direct read on capex revisions, funding terms, or hardware orders and lead times.",
+    "risk_factors": [
+      "NVDA fell 22.4% and MSFT fell 17.2% over 20 sessions, while NVDA's annualized realized volatility reached 125.7%. Concentration around a leading chip supplier and a handful of hyperscalers amplifies the impact of guidance disappointments.",
+      "In Dataiku's vendor-sponsored survey, 62% of respondents said disclosing true AI ROI would hurt their credibility. That signals weak visibility into net returns, not proof that most projects lose money.",
+      "Without current capex or financing disclosures, it is unclear whether infrastructure commitments are earning adequate returns or whether buyers are becoming more reliant on external or vendor financing."
+    ],
+    "stabilizing_factors": [
+      "Reported quarterly revenue grew 103.2% at NVDA, 18.8% at MSFT, and 24.7% at GOOGL. The snapshot does not show a broad revenue breakdown.",
+      "Forward multiples do not require obvious valuation exuberance, though they can understate risk if earnings estimates are cut.",
+      "Dataiku respondents reported productivity gains, and the India adoption coverage cited deployments moving into production. These are signs of real usage, even if returns are uneven and not independently verified."
+    ],
+    "change": {
+      "previous_score": 56,
+      "delta": 0,
+      "explanation": "Unchanged from 56. Today's broad selling and uncertain enterprise ROI sustain elevated fragility, but reported growth and subdued forward multiples still counterbalance those risks. The supplied evidence adds no direct confirmation of financing stress, order deterioration, or capex cuts that would justify a higher score."
+    },
+    "data_quality": {
+      "state": "complete",
+      "market_data_complete": true,
+      "fetched_articles": 2,
+      "fresh_articles": 2,
+      "freshness_window_hours": 48
+    },
+    "model": {
+      "requested": "~openai/gpt-latest",
+      "resolved": "openai/gpt-6.2-sol"
+    },
+    "metrics": {
+      "NVDA_price": 120.97,
+      "NVDA_5d_return_pct": -6.85,
+      "NVDA_20d_return_pct": -22.4,
+      "NVDA_realized_vol_20d_pct": 125.71,
+      "NVDA_pe_ratio": 12.99248,
+      "NVDA_forward_pe": 7.276914,
+      "NVDA_revenue_growth": 1.032,
+      "NVDA_peg_ratio": 0.14,
+      "MSFT_price": 428.02,
+      "MSFT_5d_return_pct": -10.25,
+      "MSFT_20d_return_pct": -17.21,
+      "MSFT_realized_vol_20d_pct": 33.58,
+      "MSFT_pe_ratio": 22.337162,
+      "MSFT_forward_pe": 17.682377,
+      "MSFT_revenue_growth": 0.188,
+      "MSFT_peg_ratio": 1.36,
+      "GOOGL_price": 265.65,
+      "GOOGL_5d_return_pct": -6.64,
+      "GOOGL_20d_return_pct": -6.3,
+      "GOOGL_realized_vol_20d_pct": 44.45,
+      "GOOGL_pe_ratio": 13.872585,
+      "GOOGL_forward_pe": 17.2426,
+      "GOOGL_revenue_growth": 0.247,
+      "GOOGL_peg_ratio": 0.47,
+      "market_sentiment": "BEARISH",
+      "top_headline": "62% of AI leaders are afraid to reveal ROI numbers to investors – here’s why",
+      "nvda_pe": "12.99248",
+      "revenue_growth": "1.032",
+      "peg_ratio": "0.14"
+    }
   }
 ]
