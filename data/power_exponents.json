@@ -1,7 +1,7 @@
 {
   "artifact_version": 1,
   "methodology_version": "power-exponents-dfa1-hill-v2",
-  "generated_at_utc": "2026-12-16T09:42:22.564170Z",
+  "generated_at_utc": "2026-12-17T02:02:03.635831Z",
   "provider": {
     "name": "Yahoo Finance via yfinance (unofficial provider client)",
     "client_version": "1.8.0",
@@ -8108,7 +8108,7 @@
         "requested_model": "~openai/gpt-latest",
         "resolved_model": "openai/gpt-6.2-sol"
       },
-      "stale_since_utc": "2026-12-16T09:42:22.564170Z"
+      "stale_since_utc": "2026-12-17T02:02:03.635831Z"
     },
     "SOXX": {
       "symbol": "SOXX",
@@ -16176,7 +16176,7 @@
         "requested_model": "~openai/gpt-latest",
         "resolved_model": "openai/gpt-6.2-sol"
       },
-      "stale_since_utc": "2026-12-16T09:42:22.564170Z"
+      "stale_since_utc": "2026-12-17T02:02:03.635831Z"
     },
     "NVDA": {
       "symbol": "NVDA",
@@ -24244,7 +24244,7 @@
         "requested_model": "~openai/gpt-latest",
         "resolved_model": "openai/gpt-6.2-sol"
       },
-      "stale_since_utc": "2026-12-16T09:42:22.564170Z"
+      "stale_since_utc": "2026-12-17T02:02:03.635831Z"
     },
     "SPY": {
       "symbol": "SPY",
@@ -32312,7 +32312,7 @@
         "requested_model": "~openai/gpt-latest",
         "resolved_model": "openai/gpt-6.2-sol"
       },
-      "stale_since_utc": "2026-12-16T09:42:22.564170Z"
+      "stale_since_utc": "2026-12-17T02:02:03.635831Z"
     }
   }
 }
