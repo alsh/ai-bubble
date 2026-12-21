@@ -1338,5 +1338,72 @@
       "revenue_growth": "1.032",
       "peg_ratio": "0.15"
     }
+  },
+  {
+    "schema_version": 2,
+    "methodology_version": "canary-opinion-v3",
+    "date": "2026-12-21T00:54:31.530147+00:00",
+    "score": 49,
+    "status": "YELLOW",
+    "confidence": "MEDIUM",
+    "thesis": "YELLOW — Moderate fragility over the next 6–12 months. A 20% AI-sector equity drawdown is a more credible risk than a material slowdown in AI infrastructure spending. Concentrated exposure and sharp price swings leave equities vulnerable to a guidance miss, but strong reported revenue growth and undemanding headline multiples argue against a broader bust.",
+    "reasoning": "All three stocks rebounded over five sessions, but over 20 sessions MSFT fell 9.3% and NVDA fell 3.1% while GOOGL gained 3.7%. NVDA's 134% annualized realized volatility shows how sharply a major AI bellwether can reprice. Reported forward P/Es of 8.5x for NVDA and roughly 18–19x for MSFT and GOOGL do not show broad multiple excess, though they depend on earnings estimates holding up. NVDA's 103.2% year-over-year revenue growth supports the hardware-demand case, but it is backward-looking and does not establish current orders or utilization. The CIO article illustrates how task-level productivity gains can fail to improve end-to-end business outcomes, leaving the return on infrastructure spending uncertain. That is a credible risk mechanism, not evidence of widespread ROI failure. The snapshot does not establish whether capex is accelerating, how it is financed, or whether buyers are cutting orders.",
+    "risk_factors": [
+      "Exposure concentrated in a few chip and cloud leaders can amplify a guidance miss, particularly given NVDA's unusually high realized volatility.",
+      "Enterprise AI pilots can save time on individual tasks without improving throughput, revenue, or service outcomes enough to justify broader spending.",
+      "Forward multiples can rise quickly if earnings estimates fall; the reported multiples alone do not establish that AI investment is earning adequate returns."
+    ],
+    "stabilizing_factors": [
+      "Reported quarterly revenue grew 103.2% at NVDA, 18.8% at MSFT, and 24.7% at GOOGL year over year, providing an earnings backdrop that is stronger than price volatility alone suggests.",
+      "Reported valuations do not indicate broad multiple excess, and the five-session rebound across all three names tempers the weaker monthly readings for NVDA and MSFT.",
+      "The supplied evidence shows no capex cancellations or hardware order deterioration, although it does not directly track either."
+    ],
+    "change": {
+      "previous_score": 52,
+      "delta": -3,
+      "explanation": "The score falls from 52 to 49, moving from elevated to moderate YELLOW. Today's revenue growth and reported multiples support a slightly less fragile reading, while the ROI article identifies a bottleneck without showing widespread budget cuts or financing stress. The move does not imply that infrastructure returns have improved; the main near-term vulnerability remains equity repricing."
+    },
+    "data_quality": {
+      "state": "complete",
+      "market_data_complete": true,
+      "fetched_articles": 1,
+      "fresh_articles": 1,
+      "freshness_window_hours": 48
+    },
+    "model": {
+      "requested": "~openai/gpt-latest",
+      "resolved": "openai/gpt-6.2-sol"
+    },
+    "metrics": {
+      "NVDA_price": 141.22,
+      "NVDA_5d_return_pct": 10.73,
+      "NVDA_20d_return_pct": -3.11,
+      "NVDA_realized_vol_20d_pct": 133.93,
+      "NVDA_pe_ratio": 14.802936,
+      "NVDA_forward_pe": 8.495749,
+      "NVDA_revenue_growth": 1.032,
+      "NVDA_peg_ratio": 0.15,
+      "MSFT_price": 452.15,
+      "MSFT_5d_return_pct": 2.78,
+      "MSFT_20d_return_pct": -9.26,
+      "MSFT_realized_vol_20d_pct": 39.1,
+      "MSFT_pe_ratio": 23.598642,
+      "MSFT_forward_pe": 18.662437,
+      "MSFT_revenue_growth": 0.188,
+      "MSFT_peg_ratio": 1.39,
+      "GOOGL_price": 282.49,
+      "GOOGL_5d_return_pct": 5.07,
+      "GOOGL_20d_return_pct": 3.69,
+      "GOOGL_realized_vol_20d_pct": 46.99,
+      "GOOGL_pe_ratio": 14.614071,
+      "GOOGL_forward_pe": 18.345425,
+      "GOOGL_revenue_growth": 0.247,
+      "GOOGL_peg_ratio": 0.49,
+      "market_sentiment": "MIXED",
+      "top_headline": "How CIOs can rescue ‘stranded’ agentic ROI",
+      "nvda_pe": "14.802936",
+      "revenue_growth": "1.032",
+      "peg_ratio": "0.15"
+    }
   }
 ]
