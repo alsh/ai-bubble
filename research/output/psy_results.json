@@ -1,0 +1,754 @@
+{
+  "generated_at_utc": "2026-12-20T13:10:45.782349+00:00",
+  "method": "PSY BSADF/GSADF, ADF lags=1, wild-bootstrap 95% cv",
+  "bootstrap_reps": 199,
+  "groups": {
+    "validation": [
+      {
+        "name": "Nasdaq dot-com (weekly)",
+        "observations": 470,
+        "first": "1995-01-06",
+        "last": "2004-01-02",
+        "gsadf": 2.111,
+        "gsadf_cv95": 3.307,
+        "gsadf_rejects_unit_root": false,
+        "min_window": 43,
+        "min_duration": 6,
+        "episodes": [
+          {
+            "start": "2000-02-04",
+            "end": "2000-03-31",
+            "direction": "up",
+            "peak_excess": "2000-03-10",
+            "steps": 9
+          }
+        ],
+        "episodes_strict": [],
+        "latest_bsadf": 0.062,
+        "latest_cv95": 0.268,
+        "reference_peak": "2000-03-10",
+        "flagged_at_peak": true,
+        "strict_up_episode_before_peak": null,
+        "last_episode_before_peak": {
+          "start": "2000-02-04",
+          "end": "2000-03-31",
+          "lead_steps_start_to_peak": 5,
+          "end_minus_peak_steps": 3
+        },
+        "max_drawdown_after_peak_pct": -77.4,
+        "share_flagged_prior_year": 0.226
+      },
+      {
+        "name": "Shanghai 2015 (daily)",
+        "observations": 750,
+        "first": "2013-06-03",
+        "last": "2016-06-30",
+        "gsadf": 4.07,
+        "gsadf_cv95": 3.827,
+        "gsadf_rejects_unit_root": true,
+        "min_window": 56,
+        "min_duration": 6,
+        "episodes": [
+          {
+            "start": "2014-11-24",
+            "end": "2015-01-16",
+            "direction": "up",
+            "peak_excess": "2014-12-08",
+            "steps": 37
+          },
+          {
+            "start": "2015-03-12",
+            "end": "2015-06-18",
+            "direction": "up",
+            "peak_excess": "2015-04-29",
+            "steps": 69
+          }
+        ],
+        "episodes_strict": [],
+        "latest_bsadf": -1.104,
+        "latest_cv95": 0.511,
+        "reference_peak": "2015-06-12",
+        "flagged_at_peak": true,
+        "strict_up_episode_before_peak": null,
+        "last_episode_before_peak": {
+          "start": "2015-03-12",
+          "end": "2015-06-18",
+          "lead_steps_start_to_peak": 64,
+          "end_minus_peak_steps": 4
+        },
+        "max_drawdown_after_peak_pct": -48.6,
+        "share_flagged_prior_year": 0.482
+      }
+    ],
+    "us_2026": [
+      {
+        "name": "SOXX / SPY",
+        "observations": 745,
+        "first": "2024-01-02",
+        "last": "2026-12-18",
+        "gsadf": 2.784,
+        "gsadf_cv95": 3.491,
+        "gsadf_rejects_unit_root": false,
+        "min_window": 56,
+        "min_duration": 6,
+        "episodes": [
+          {
+            "start": "2026-04-16",
+            "end": "2026-06-04",
+            "direction": "up",
+            "peak_excess": "2026-05-11",
+            "steps": 35
+          },
+          {
+            "start": "2026-06-11",
+            "end": "2026-06-25",
+            "direction": "up",
+            "peak_excess": "2026-06-22",
+            "steps": 10
+          }
+        ],
+        "episodes_strict": [],
+        "latest_bsadf": -0.672,
+        "latest_cv95": 0.933,
+        "reference_peak": "2026-10-05",
+        "flagged_at_peak": false,
+        "strict_up_episode_before_peak": null,
+        "last_episode_before_peak": {
+          "start": "2026-06-11",
+          "end": "2026-06-25",
+          "lead_steps_start_to_peak": 79,
+          "end_minus_peak_steps": -70
+        },
+        "max_drawdown_after_peak_pct": -29.6,
+        "share_flagged_prior_year": 0.241
+      },
+      {
+        "name": "NVDA / SPY",
+        "observations": 745,
+        "first": "2024-01-02",
+        "last": "2026-12-18",
+        "gsadf": 3.864,
+        "gsadf_cv95": 3.017,
+        "gsadf_rejects_unit_root": true,
+        "min_window": 56,
+        "min_duration": 6,
+        "episodes": [
+          {
+            "start": "2026-11-09",
+            "end": "2026-11-20",
+            "direction": "down",
+            "peak_excess": "2026-11-20",
+            "steps": 10
+          }
+        ],
+        "episodes_strict": [],
+        "latest_bsadf": 0.113,
+        "latest_cv95": 1.151,
+        "reference_peak": "2026-10-06",
+        "flagged_at_peak": false,
+        "strict_up_episode_before_peak": null,
+        "max_drawdown_after_peak_pct": -43.5,
+        "share_flagged_prior_year": 0.0
+      },
+      {
+        "name": "QQQ / SPY",
+        "observations": 745,
+        "first": "2024-01-02",
+        "last": "2026-12-18",
+        "gsadf": 3.259,
+        "gsadf_cv95": 3.821,
+        "gsadf_rejects_unit_root": false,
+        "min_window": 56,
+        "min_duration": 6,
+        "episodes": [
+          {
+            "start": "2026-05-05",
+            "end": "2026-05-14",
+            "direction": "up",
+            "peak_excess": "2026-05-08",
+            "steps": 8
+          },
+          {
+            "start": "2026-05-21",
+            "end": "2026-06-04",
+            "direction": "up",
+            "peak_excess": "2026-06-03",
+            "steps": 10
+          }
+        ],
+        "episodes_strict": [],
+        "latest_bsadf": -1.078,
+        "latest_cv95": 0.908,
+        "reference_peak": "2026-10-06",
+        "flagged_at_peak": false,
+        "strict_up_episode_before_peak": null,
+        "last_episode_before_peak": {
+          "start": "2026-05-21",
+          "end": "2026-06-04",
+          "lead_steps_start_to_peak": 94,
+          "end_minus_peak_steps": -85
+        },
+        "max_drawdown_after_peak_pct": -9.5,
+        "share_flagged_prior_year": 0.075
+      },
+      {
+        "name": "SOXX",
+        "observations": 745,
+        "first": "2024-01-02",
+        "last": "2026-12-18",
+        "gsadf": 2.053,
+        "gsadf_cv95": 3.55,
+        "gsadf_rejects_unit_root": false,
+        "min_window": 56,
+        "min_duration": 6,
+        "episodes": [
+          {
+            "start": "2026-04-30",
+            "end": "2026-06-04",
+            "direction": "up",
+            "peak_excess": "2026-06-03",
+            "steps": 25
+          }
+        ],
+        "episodes_strict": [],
+        "latest_bsadf": -0.61,
+        "latest_cv95": 0.942,
+        "reference_peak": "2026-10-05",
+        "flagged_at_peak": false,
+        "strict_up_episode_before_peak": null,
+        "last_episode_before_peak": {
+          "start": "2026-04-30",
+          "end": "2026-06-04",
+          "lead_steps_start_to_peak": 108,
+          "end_minus_peak_steps": -84
+        },
+        "max_drawdown_after_peak_pct": -37.2,
+        "share_flagged_prior_year": 0.142
+      },
+      {
+        "name": "NVDA",
+        "observations": 745,
+        "first": "2024-01-02",
+        "last": "2026-12-18",
+        "gsadf": 4.113,
+        "gsadf_cv95": 3.078,
+        "gsadf_rejects_unit_root": true,
+        "min_window": 56,
+        "min_duration": 6,
+        "episodes": [
+          {
+            "start": "2024-06-12",
+            "end": "2024-06-20",
+            "direction": "up",
+            "peak_excess": "2024-06-18",
+            "steps": 6
+          },
+          {
+            "start": "2026-11-12",
+            "end": "2026-11-20",
+            "direction": "down",
+            "peak_excess": "2026-11-20",
+            "steps": 7
+          }
+        ],
+        "episodes_strict": [],
+        "latest_bsadf": -0.105,
+        "latest_cv95": 1.113,
+        "reference_peak": "2026-10-06",
+        "flagged_at_peak": false,
+        "strict_up_episode_before_peak": null,
+        "last_episode_before_peak": {
+          "start": "2024-06-12",
+          "end": "2024-06-20",
+          "lead_steps_start_to_peak": 580,
+          "end_minus_peak_steps": -575
+        },
+        "max_drawdown_after_peak_pct": -50.1,
+        "share_flagged_prior_year": 0.0
+      },
+      {
+        "name": "QQQ",
+        "observations": 745,
+        "first": "2024-01-02",
+        "last": "2026-12-18",
+        "gsadf": 1.212,
+        "gsadf_cv95": 3.427,
+        "gsadf_rejects_unit_root": false,
+        "min_window": 56,
+        "min_duration": 6,
+        "episodes": [
+          {
+            "start": "2024-07-02",
+            "end": "2024-07-10",
+            "direction": "up",
+            "peak_excess": "2024-07-10",
+            "steps": 6
+          },
+          {
+            "start": "2026-05-06",
+            "end": "2026-05-14",
+            "direction": "up",
+            "peak_excess": "2026-05-11",
+            "steps": 7
+          },
+          {
+            "start": "2026-05-26",
+            "end": "2026-06-04",
+            "direction": "up",
+            "peak_excess": "2026-06-01",
+            "steps": 8
+          }
+        ],
+        "episodes_strict": [],
+        "latest_bsadf": -1.063,
+        "latest_cv95": 1.026,
+        "reference_peak": "2026-10-06",
+        "flagged_at_peak": false,
+        "strict_up_episode_before_peak": null,
+        "last_episode_before_peak": {
+          "start": "2026-05-26",
+          "end": "2026-06-04",
+          "lead_steps_start_to_peak": 92,
+          "end_minus_peak_steps": -85
+        },
+        "max_drawdown_after_peak_pct": -19.9,
+        "share_flagged_prior_year": 0.059
+      },
+      {
+        "name": "SPY",
+        "observations": 745,
+        "first": "2024-01-02",
+        "last": "2026-12-18",
+        "gsadf": 1.108,
+        "gsadf_cv95": 3.668,
+        "gsadf_rejects_unit_root": false,
+        "min_window": 56,
+        "min_duration": 6,
+        "episodes": [
+          {
+            "start": "2024-07-03",
+            "end": "2024-07-16",
+            "direction": "up",
+            "peak_excess": "2024-07-10",
+            "steps": 9
+          }
+        ],
+        "episodes_strict": [],
+        "latest_bsadf": -1.073,
+        "latest_cv95": 1.32,
+        "reference_peak": "2026-10-06",
+        "flagged_at_peak": false,
+        "strict_up_episode_before_peak": null,
+        "last_episode_before_peak": {
+          "start": "2024-07-03",
+          "end": "2024-07-16",
+          "lead_steps_start_to_peak": 566,
+          "end_minus_peak_steps": -558
+        },
+        "max_drawdown_after_peak_pct": -11.6,
+        "share_flagged_prior_year": 0.004
+      }
+    ],
+    "us_long_weekly": [
+      {
+        "name": "SOXX / SPY (weekly)",
+        "observations": 625,
+        "first": "2015-01-02",
+        "last": "2026-12-18",
+        "gsadf": 3.17,
+        "gsadf_cv95": 2.961,
+        "gsadf_rejects_unit_root": true,
+        "min_window": 51,
+        "min_duration": 6,
+        "episodes": [
+          {
+            "start": "2020-11-20",
+            "end": "2021-02-26",
+            "direction": "up",
+            "peak_excess": "2021-01-22",
+            "steps": 15
+          },
+          {
+            "start": "2026-05-01",
+            "end": "2026-06-26",
+            "direction": "up",
+            "peak_excess": "2026-06-19",
+            "steps": 9
+          }
+        ],
+        "episodes_strict": [],
+        "latest_bsadf": -0.492,
+        "latest_cv95": 1.4,
+        "reference_peak": "2026-10-09",
+        "flagged_at_peak": false,
+        "strict_up_episode_before_peak": null,
+        "last_episode_before_peak": {
+          "start": "2026-05-01",
+          "end": "2026-06-26",
+          "lead_steps_start_to_peak": 23,
+          "end_minus_peak_steps": -15
+        },
+        "max_drawdown_after_peak_pct": -25.3,
+        "share_flagged_prior_year": 0.17
+      },
+      {
+        "name": "NVDA / SPY (weekly)",
+        "observations": 625,
+        "first": "2015-01-02",
+        "last": "2026-12-18",
+        "gsadf": 1.743,
+        "gsadf_cv95": 2.866,
+        "gsadf_rejects_unit_root": false,
+        "min_window": 51,
+        "min_duration": 6,
+        "episodes": [
+          {
+            "start": "2016-07-08",
+            "end": "2017-02-17",
+            "direction": "up",
+            "peak_excess": "2016-11-18",
+            "steps": 33
+          },
+          {
+            "start": "2020-07-31",
+            "end": "2020-11-06",
+            "direction": "up",
+            "peak_excess": "2020-08-21",
+            "steps": 15
+          },
+          {
+            "start": "2024-02-02",
+            "end": "2024-08-23",
+            "direction": "up",
+            "peak_excess": "2024-06-14",
+            "steps": 30
+          },
+          {
+            "start": "2024-10-04",
+            "end": "2025-01-24",
+            "direction": "up",
+            "peak_excess": "2024-11-08",
+            "steps": 17
+          },
+          {
+            "start": "2025-07-18",
+            "end": "2025-08-29",
+            "direction": "up",
+            "peak_excess": "2025-08-15",
+            "steps": 7
+          },
+          {
+            "start": "2025-09-12",
+            "end": "2025-11-14",
+            "direction": "up",
+            "peak_excess": "2025-10-31",
+            "steps": 10
+          }
+        ],
+        "episodes_strict": [],
+        "latest_bsadf": -0.249,
+        "latest_cv95": 1.676,
+        "reference_peak": "2026-10-09",
+        "flagged_at_peak": false,
+        "strict_up_episode_before_peak": null,
+        "last_episode_before_peak": {
+          "start": "2025-09-12",
+          "end": "2025-11-14",
+          "lead_steps_start_to_peak": 56,
+          "end_minus_peak_steps": -47
+        },
+        "max_drawdown_after_peak_pct": -38.5,
+        "share_flagged_prior_year": 0.132
+      },
+      {
+        "name": "QQQ / SPY (weekly)",
+        "observations": 625,
+        "first": "2015-01-02",
+        "last": "2026-12-18",
+        "gsadf": 3.324,
+        "gsadf_cv95": 3.319,
+        "gsadf_rejects_unit_root": true,
+        "min_window": 51,
+        "min_duration": 6,
+        "episodes": [
+          {
+            "start": "2020-01-24",
+            "end": "2020-04-03",
+            "direction": "up",
+            "peak_excess": "2020-03-20",
+            "steps": 11
+          },
+          {
+            "start": "2020-04-17",
+            "end": "2020-05-29",
+            "direction": "up",
+            "peak_excess": "2020-05-15",
+            "steps": 7
+          },
+          {
+            "start": "2020-07-31",
+            "end": "2020-09-04",
+            "direction": "up",
+            "peak_excess": "2020-08-28",
+            "steps": 6
+          },
+          {
+            "start": "2020-12-04",
+            "end": "2021-02-19",
+            "direction": "up",
+            "peak_excess": "2021-02-12",
+            "steps": 12
+          }
+        ],
+        "episodes_strict": [],
+        "latest_bsadf": -1.044,
+        "latest_cv95": 1.212,
+        "reference_peak": "2026-10-09",
+        "flagged_at_peak": false,
+        "strict_up_episode_before_peak": null,
+        "last_episode_before_peak": {
+          "start": "2020-12-04",
+          "end": "2021-02-19",
+          "lead_steps_start_to_peak": 305,
+          "end_minus_peak_steps": -294
+        },
+        "max_drawdown_after_peak_pct": -8.6,
+        "share_flagged_prior_year": 0.0
+      }
+    ],
+    "china": [
+      {
+        "name": "HS Tech ETF 3033.HK",
+        "observations": 874,
+        "first": "2023-06-01",
+        "last": "2026-12-18",
+        "gsadf": 4.089,
+        "gsadf_cv95": 3.335,
+        "gsadf_rejects_unit_root": true,
+        "min_window": 61,
+        "min_duration": 6,
+        "episodes": [
+          {
+            "start": "2024-09-27",
+            "end": "2024-10-07",
+            "direction": "up",
+            "peak_excess": "2024-10-02",
+            "steps": 6
+          }
+        ],
+        "episodes_strict": [],
+        "latest_bsadf": 0.167,
+        "latest_cv95": 0.652,
+        "reference_peak": "2025-10-02",
+        "flagged_at_peak": false,
+        "strict_up_episode_before_peak": null,
+        "last_episode_before_peak": {
+          "start": "2024-09-27",
+          "end": "2024-10-07",
+          "lead_steps_start_to_peak": 249,
+          "end_minus_peak_steps": -244
+        },
+        "max_drawdown_after_peak_pct": -49.5,
+        "share_flagged_prior_year": 0.051
+      },
+      {
+        "name": "3033.HK / HSI",
+        "observations": 874,
+        "first": "2023-06-01",
+        "last": "2026-12-18",
+        "gsadf": 2.058,
+        "gsadf_cv95": 3.074,
+        "gsadf_rejects_unit_root": false,
+        "min_window": 61,
+        "min_duration": 6,
+        "episodes": [
+          {
+            "start": "2024-01-26",
+            "end": "2024-02-05",
+            "direction": "down",
+            "peak_excess": "2024-01-31",
+            "steps": 7
+          },
+          {
+            "start": "2026-02-25",
+            "end": "2026-03-05",
+            "direction": "down",
+            "peak_excess": "2026-03-03",
+            "steps": 7
+          }
+        ],
+        "episodes_strict": [],
+        "latest_bsadf": 0.421,
+        "latest_cv95": 0.784,
+        "reference_peak": "2025-10-02",
+        "flagged_at_peak": false,
+        "strict_up_episode_before_peak": null,
+        "max_drawdown_after_peak_pct": -37.2,
+        "share_flagged_prior_year": 0.024
+      },
+      {
+        "name": "KWEB",
+        "observations": 892,
+        "first": "2023-06-01",
+        "last": "2026-12-18",
+        "gsadf": 3.191,
+        "gsadf_cv95": 3.013,
+        "gsadf_rejects_unit_root": true,
+        "min_window": 62,
+        "min_duration": 6,
+        "episodes": [
+          {
+            "start": "2025-09-11",
+            "end": "2025-09-22",
+            "direction": "up",
+            "peak_excess": "2025-09-17",
+            "steps": 8
+          }
+        ],
+        "episodes_strict": [],
+        "latest_bsadf": -0.046,
+        "latest_cv95": 0.583,
+        "reference_peak": "2025-10-02",
+        "flagged_at_peak": false,
+        "strict_up_episode_before_peak": null,
+        "last_episode_before_peak": {
+          "start": "2025-09-11",
+          "end": "2025-09-22",
+          "lead_steps_start_to_peak": 15,
+          "end_minus_peak_steps": -8
+        },
+        "max_drawdown_after_peak_pct": -48.8,
+        "share_flagged_prior_year": 0.067
+      },
+      {
+        "name": "KWEB / SPY",
+        "observations": 892,
+        "first": "2023-06-01",
+        "last": "2026-12-18",
+        "gsadf": 2.402,
+        "gsadf_cv95": 3.238,
+        "gsadf_rejects_unit_root": false,
+        "min_window": 62,
+        "min_duration": 6,
+        "episodes": [
+          {
+            "start": "2026-02-26",
+            "end": "2026-03-06",
+            "direction": "down",
+            "peak_excess": "2026-03-05",
+            "steps": 7
+          },
+          {
+            "start": "2026-04-01",
+            "end": "2026-04-15",
+            "direction": "down",
+            "peak_excess": "2026-04-13",
+            "steps": 10
+          },
+          {
+            "start": "2026-04-20",
+            "end": "2026-05-05",
+            "direction": "down",
+            "peak_excess": "2026-04-29",
+            "steps": 12
+          },
+          {
+            "start": "2026-05-18",
+            "end": "2026-06-01",
+            "direction": "down",
+            "peak_excess": "2026-05-29",
+            "steps": 10
+          },
+          {
+            "start": "2026-06-03",
+            "end": "2026-07-14",
+            "direction": "down",
+            "peak_excess": "2026-06-25",
+            "steps": 28
+          },
+          {
+            "start": "2026-09-08",
+            "end": "2026-09-21",
+            "direction": "down",
+            "peak_excess": "2026-09-17",
+            "steps": 10
+          },
+          {
+            "start": "2026-09-23",
+            "end": "2026-11-03",
+            "direction": "down",
+            "peak_excess": "2026-10-29",
+            "steps": 30
+          }
+        ],
+        "episodes_strict": [],
+        "latest_bsadf": 0.232,
+        "latest_cv95": 0.677,
+        "reference_peak": "2025-10-02",
+        "flagged_at_peak": false,
+        "strict_up_episode_before_peak": null,
+        "max_drawdown_after_peak_pct": -52.7,
+        "share_flagged_prior_year": 0.02
+      },
+      {
+        "name": "Shanghai Composite",
+        "observations": 862,
+        "first": "2023-06-01",
+        "last": "2026-12-18",
+        "gsadf": 2.319,
+        "gsadf_cv95": 4.601,
+        "gsadf_rejects_unit_root": false,
+        "min_window": 61,
+        "min_duration": 6,
+        "episodes": [
+          {
+            "start": "2024-09-09",
+            "end": "2024-09-18",
+            "direction": "down",
+            "peak_excess": "2024-09-13",
+            "steps": 6
+          },
+          {
+            "start": "2025-08-15",
+            "end": "2025-08-26",
+            "direction": "up",
+            "peak_excess": "2025-08-25",
+            "steps": 8
+          }
+        ],
+        "episodes_strict": [],
+        "latest_bsadf": -0.839,
+        "latest_cv95": 0.524,
+        "reference_peak": "2026-05-13",
+        "flagged_at_peak": false,
+        "strict_up_episode_before_peak": null,
+        "last_episode_before_peak": {
+          "start": "2025-08-15",
+          "end": "2025-08-26",
+          "lead_steps_start_to_peak": 175,
+          "end_minus_peak_steps": -168
+        },
+        "max_drawdown_after_peak_pct": -18.1,
+        "share_flagged_prior_year": 0.071
+      }
+    ]
+  },
+  "null": {
+    "SOXX / SPY": {
+      "shuffles": 20,
+      "gsadf_rejections": 0,
+      "mean_flagged_steps": 41.7,
+      "max_flagged_steps": 135,
+      "share_with_any_episode": 0.8,
+      "share_with_strict_episode": 0.0
+    },
+    "HS Tech ETF 3033.HK": {
+      "shuffles": 20,
+      "gsadf_rejections": 0,
+      "mean_flagged_steps": 23.2,
+      "max_flagged_steps": 91,
+      "share_with_any_episode": 0.65,
+      "share_with_strict_episode": 0.0
+    }
+  }
+}

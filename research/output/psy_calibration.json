@@ -1,0 +1,360 @@
+{
+  "method": "wild-bootstrap pointwise cv; min duration = 95% quantile of the longest null run (+1), from an independent null set",
+  "reps": 199,
+  "cases": [
+    {
+      "name": "Shanghai 2015 (daily)",
+      "observations": 750,
+      "frequency": "D",
+      "reference_peak": "2015-06-12",
+      "default_min_duration": 6,
+      "calibrated_min_duration": 84,
+      "null_share_any_default_episode": 0.7587939698492462,
+      "null_longest_run_quantiles": {
+        "50": 11.0,
+        "90": 51.80000000000007,
+        "95": 83.0,
+        "99": 110.50000000000026
+      },
+      "episodes_default": [
+        {
+          "start": "2014-09-29",
+          "end": "2014-10-15",
+          "direction": "up",
+          "steps": 8
+        },
+        {
+          "start": "2014-11-25",
+          "end": "2014-12-08",
+          "direction": "up",
+          "steps": 10
+        },
+        {
+          "start": "2014-12-10",
+          "end": "2015-01-16",
+          "direction": "up",
+          "steps": 25
+        },
+        {
+          "start": "2015-03-09",
+          "end": "2015-06-18",
+          "direction": "up",
+          "steps": 72
+        }
+      ],
+      "episodes_calibrated": [],
+      "latest_state": "none"
+    },
+    {
+      "name": "Nasdaq dot-com (weekly)",
+      "observations": 470,
+      "frequency": "W",
+      "reference_peak": "2000-03-10",
+      "default_min_duration": 6,
+      "calibrated_min_duration": 53,
+      "null_share_any_default_episode": 0.5025125628140703,
+      "null_longest_run_quantiles": {
+        "50": 6.0,
+        "90": 33.0,
+        "95": 52.0,
+        "99": 113.52000000000027
+      },
+      "episodes_default": [
+        {
+          "start": "1999-12-10",
+          "end": "2000-01-21",
+          "direction": "up",
+          "steps": 7
+        },
+        {
+          "start": "2000-02-04",
+          "end": "2000-03-31",
+          "direction": "up",
+          "steps": 9
+        }
+      ],
+      "episodes_calibrated": [],
+      "latest_state": "none"
+    },
+    {
+      "name": "SOXX / SPY",
+      "observations": 745,
+      "frequency": "D",
+      "reference_peak": "2026-10-05",
+      "default_min_duration": 6,
+      "calibrated_min_duration": 55,
+      "null_share_any_default_episode": 0.6934673366834171,
+      "null_longest_run_quantiles": {
+        "50": 11.0,
+        "90": 38.400000000000034,
+        "95": 53.099999999999994,
+        "99": 73.16000000000008
+      },
+      "episodes_default": [
+        {
+          "start": "2026-04-16",
+          "end": "2026-06-04",
+          "direction": "up",
+          "steps": 35
+        },
+        {
+          "start": "2026-06-08",
+          "end": "2026-06-15",
+          "direction": "up",
+          "steps": 6
+        },
+        {
+          "start": "2026-06-17",
+          "end": "2026-06-25",
+          "direction": "up",
+          "steps": 6
+        }
+      ],
+      "episodes_calibrated": [],
+      "latest_state": "none"
+    },
+    {
+      "name": "QQQ / SPY",
+      "observations": 745,
+      "frequency": "D",
+      "reference_peak": "2026-10-06",
+      "default_min_duration": 6,
+      "calibrated_min_duration": 50,
+      "null_share_any_default_episode": 0.7487437185929648,
+      "null_longest_run_quantiles": {
+        "50": 12.0,
+        "90": 34.20000000000002,
+        "95": 48.099999999999994,
+        "99": 72.34000000000017
+      },
+      "episodes_default": [
+        {
+          "start": "2026-05-01",
+          "end": "2026-05-15",
+          "direction": "up",
+          "steps": 11
+        },
+        {
+          "start": "2026-05-26",
+          "end": "2026-06-04",
+          "direction": "up",
+          "steps": 8
+        }
+      ],
+      "episodes_calibrated": [],
+      "latest_state": "none"
+    },
+    {
+      "name": "NVDA / SPY",
+      "observations": 745,
+      "frequency": "D",
+      "reference_peak": "2026-10-06",
+      "default_min_duration": 6,
+      "calibrated_min_duration": 50,
+      "null_share_any_default_episode": 0.7437185929648241,
+      "null_longest_run_quantiles": {
+        "50": 10.0,
+        "90": 30.0,
+        "95": 49.0,
+        "99": 94.34000000000017
+      },
+      "episodes_default": [
+        {
+          "start": "2026-11-09",
+          "end": "2026-11-20",
+          "direction": "down",
+          "steps": 10
+        }
+      ],
+      "episodes_calibrated": [],
+      "latest_state": "none"
+    },
+    {
+      "name": "KWEB",
+      "observations": 892,
+      "frequency": "D",
+      "reference_peak": "2025-10-02",
+      "default_min_duration": 6,
+      "calibrated_min_duration": 76,
+      "null_share_any_default_episode": 0.7788944723618091,
+      "null_longest_run_quantiles": {
+        "50": 13.0,
+        "90": 49.20000000000002,
+        "95": 74.39999999999998,
+        "99": 87.08000000000004
+      },
+      "episodes_default": [],
+      "episodes_calibrated": [],
+      "latest_state": "none"
+    },
+    {
+      "name": "HS Tech ETF 3033.HK",
+      "observations": 874,
+      "frequency": "D",
+      "reference_peak": "2025-10-02",
+      "default_min_duration": 6,
+      "calibrated_min_duration": 69,
+      "null_share_any_default_episode": 0.7437185929648241,
+      "null_longest_run_quantiles": {
+        "50": 13.0,
+        "90": 41.0,
+        "95": 67.19999999999999,
+        "99": 93.06000000000003
+      },
+      "episodes_default": [
+        {
+          "start": "2026-10-22",
+          "end": "2026-10-30",
+          "direction": "down",
+          "steps": 7
+        }
+      ],
+      "episodes_calibrated": [],
+      "latest_state": "none"
+    },
+    {
+      "name": "SOXX / SPY (weekly)",
+      "observations": 625,
+      "frequency": "W",
+      "reference_peak": "2026-10-05",
+      "default_min_duration": 6,
+      "calibrated_min_duration": 63,
+      "null_share_any_default_episode": 0.7487437185929648,
+      "null_longest_run_quantiles": {
+        "50": 11.0,
+        "90": 37.60000000000005,
+        "95": 61.099999999999994,
+        "99": 103.0
+      },
+      "episodes_default": [
+        {
+          "start": "2017-10-13",
+          "end": "2017-11-24",
+          "direction": "up",
+          "steps": 7
+        },
+        {
+          "start": "2020-10-09",
+          "end": "2021-02-26",
+          "direction": "up",
+          "steps": 21
+        },
+        {
+          "start": "2026-04-10",
+          "end": "2026-06-26",
+          "direction": "up",
+          "steps": 12
+        }
+      ],
+      "episodes_calibrated": [],
+      "latest_state": "none"
+    }
+  ],
+  "sensitivity": [
+    {
+      "name": "SOXX / SPY",
+      "lags": 0,
+      "min_window": 56,
+      "calibrated_min_duration": 56,
+      "episodes_calibrated": []
+    },
+    {
+      "name": "SOXX / SPY",
+      "lags": 1,
+      "min_window": 56,
+      "calibrated_min_duration": 52,
+      "episodes_calibrated": []
+    },
+    {
+      "name": "SOXX / SPY",
+      "lags": 2,
+      "min_window": 56,
+      "calibrated_min_duration": 53,
+      "episodes_calibrated": []
+    },
+    {
+      "name": "SOXX / SPY",
+      "lags": 1,
+      "min_window": 84,
+      "calibrated_min_duration": 53,
+      "episodes_calibrated": []
+    },
+    {
+      "name": "SOXX / SPY",
+      "lags": 1,
+      "min_window": 42,
+      "calibrated_min_duration": 51,
+      "episodes_calibrated": []
+    },
+    {
+      "name": "KWEB",
+      "lags": 0,
+      "min_window": 62,
+      "calibrated_min_duration": 68,
+      "episodes_calibrated": []
+    },
+    {
+      "name": "KWEB",
+      "lags": 1,
+      "min_window": 62,
+      "calibrated_min_duration": 73,
+      "episodes_calibrated": []
+    },
+    {
+      "name": "KWEB",
+      "lags": 2,
+      "min_window": 62,
+      "calibrated_min_duration": 66,
+      "episodes_calibrated": []
+    },
+    {
+      "name": "KWEB",
+      "lags": 1,
+      "min_window": 93,
+      "calibrated_min_duration": 84,
+      "episodes_calibrated": []
+    },
+    {
+      "name": "KWEB",
+      "lags": 1,
+      "min_window": 46,
+      "calibrated_min_duration": 69,
+      "episodes_calibrated": []
+    },
+    {
+      "name": "Shanghai 2015 (daily)",
+      "lags": 0,
+      "min_window": 56,
+      "calibrated_min_duration": 82,
+      "episodes_calibrated": []
+    },
+    {
+      "name": "Shanghai 2015 (daily)",
+      "lags": 1,
+      "min_window": 56,
+      "calibrated_min_duration": 86,
+      "episodes_calibrated": []
+    },
+    {
+      "name": "Shanghai 2015 (daily)",
+      "lags": 2,
+      "min_window": 56,
+      "calibrated_min_duration": 84,
+      "episodes_calibrated": []
+    },
+    {
+      "name": "Shanghai 2015 (daily)",
+      "lags": 1,
+      "min_window": 84,
+      "calibrated_min_duration": 86,
+      "episodes_calibrated": []
+    },
+    {
+      "name": "Shanghai 2015 (daily)",
+      "lags": 1,
+      "min_window": 42,
+      "calibrated_min_duration": 83,
+      "episodes_calibrated": []
+    }
+  ]
+}
