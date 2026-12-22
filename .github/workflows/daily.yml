@@ -31,7 +31,6 @@ jobs:
     - name: Run Agent
       env:
         OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-        POWER_EXPONENTS_ENABLED: ${{ vars.POWER_EXPONENTS_ENABLED || '0' }}
       run: |
         python src/agent.py
 
