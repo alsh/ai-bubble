@@ -1,7 +1,7 @@
 {
   "artifact_version": 1,
   "methodology_version": "power-exponents-dfa1-hill-v2",
-  "generated_at_utc": "2026-12-22T03:00:25.209602Z",
+  "generated_at_utc": "2026-12-23T01:57:15.512861Z",
   "provider": {
     "name": "Yahoo Finance via yfinance (unofficial provider client)",
     "client_version": "1.9.0",
@@ -44,8 +44,8 @@
   "instruments": {
     "QQQ": {
       "symbol": "QQQ",
-      "status": "available",
-      "status_message": null,
+      "status": "stale",
+      "status_message": "Price history unavailable: ValueError: daily closes contains a non-finite value",
       "source": "Yahoo Finance via yfinance (unofficial provider client)",
       "price_adjustment": "yfinance history(auto_adjust=True, interval='1d', prepost=False, repair=False)",
       "history_type": "reconstructed",
@@ -8107,12 +8107,13 @@
         "estimator_version": "power-exponents-dfa1-hill-v2",
         "requested_model": "~openai/gpt-latest",
         "resolved_model": "openai/gpt-6.2-sol"
-      }
+      },
+      "stale_since_utc": "2026-12-23T01:57:15.512861Z"
     },
     "SOXX": {
       "symbol": "SOXX",
-      "status": "available",
-      "status_message": null,
+      "status": "stale",
+      "status_message": "Price history unavailable: ValueError: daily closes contains a non-finite value",
       "source": "Yahoo Finance via yfinance (unofficial provider client)",
       "price_adjustment": "yfinance history(auto_adjust=True, interval='1d', prepost=False, repair=False)",
       "history_type": "reconstructed",
@@ -16174,12 +16175,13 @@
         "estimator_version": "power-exponents-dfa1-hill-v2",
         "requested_model": "~openai/gpt-latest",
         "resolved_model": "openai/gpt-6.2-sol"
-      }
+      },
+      "stale_since_utc": "2026-12-23T01:57:15.512861Z"
     },
     "NVDA": {
       "symbol": "NVDA",
-      "status": "available",
-      "status_message": null,
+      "status": "stale",
+      "status_message": "Price history unavailable: ValueError: daily closes contains a non-finite value",
       "source": "Yahoo Finance via yfinance (unofficial provider client)",
       "price_adjustment": "yfinance history(auto_adjust=True, interval='1d', prepost=False, repair=False)",
       "history_type": "reconstructed",
@@ -24241,12 +24243,13 @@
         "estimator_version": "power-exponents-dfa1-hill-v2",
         "requested_model": "~openai/gpt-latest",
         "resolved_model": "openai/gpt-6.2-sol"
-      }
+      },
+      "stale_since_utc": "2026-12-23T01:57:15.512861Z"
     },
     "SPY": {
       "symbol": "SPY",
-      "status": "available",
-      "status_message": null,
+      "status": "stale",
+      "status_message": "Price history unavailable: ValueError: daily closes contains a non-finite value",
       "source": "Yahoo Finance via yfinance (unofficial provider client)",
       "price_adjustment": "yfinance history(auto_adjust=True, interval='1d', prepost=False, repair=False)",
       "history_type": "reconstructed",
@@ -32308,7 +32311,8 @@
         "estimator_version": "power-exponents-dfa1-hill-v2",
         "requested_model": "~openai/gpt-latest",
         "resolved_model": "openai/gpt-6.2-sol"
-      }
+      },
+      "stale_since_utc": "2026-12-23T01:57:15.512861Z"
     }
   }
 }
