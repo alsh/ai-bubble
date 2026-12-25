@@ -1472,5 +1472,207 @@
       "revenue_growth": "1.032",
       "peg_ratio": "0.15"
     }
+  },
+  {
+    "schema_version": 2,
+    "methodology_version": "canary-opinion-v3",
+    "date": "2026-12-23T01:57:14.580240+00:00",
+    "score": 48,
+    "status": "YELLOW",
+    "confidence": "MEDIUM",
+    "thesis": "YELLOW — Moderate fragility over the next 6–12 months. A 20% AI-sector equity drawdown is more plausible than a material slowdown in AI infrastructure spending. Strong supplier growth and undemanding headline multiples provide support, but concentrated exposure makes equities sensitive to a guidance miss before broad enterprise returns are verified.",
+    "reasoning": "Five-session gains of 7.14% to 14.42% across all three names indicate constructive sentiment, but annualized realized volatility of 39% to 71% points to sizable price swings. With 20-session returns unavailable, the rally does not establish a sustained trend. Forward P/Es of about 8x for Nvidia and 19x for Microsoft and Alphabet do not signal broad valuation excess on their face, though that support depends on earnings estimates holding up. Nvidia's 103.2% year-over-year revenue growth is a strong, if indirect, signal of hardware demand; it does not establish future order durability or buyer returns. The CIO article reports that 62% of surveyed CEOs expected AI to pay off, versus 48% of non-technology executives outside the C-suite. Those are expectations, not realized ROI. The supplied evidence does not show whether infrastructure spending is earning adequate returns or how it is financed, and it provides no direct evidence of order softening or capex cuts. The market and earnings signals support a directional judgment, but the gaps on financing and downstream returns limit confidence.",
+    "risk_factors": [
+      "Concentration in a leading chip supplier and a handful of hyperscalers could amplify a guidance miss or an infrastructure budget reset across AI-linked equities.",
+      "Nvidia's roughly 8x forward multiple offers less protection if earnings estimates fall; its 71.35% annualized realized volatility shows how sharply the stock can move.",
+      "Survey optimism does not verify enterprise ROI, and the supplied evidence cannot establish whether infrastructure investment is paying off or becoming more reliant on external or vendor financing."
+    ],
+    "stabilizing_factors": [
+      "Reported year-over-year revenue growth of 103.2% at Nvidia, 18.8% at Microsoft, and 24.7% at Alphabet shows operating momentum beyond the recent share-price rally.",
+      "Headline forward multiples are not broadly stretched relative to the reported growth, provided earnings estimates hold up.",
+      "All three stocks rose over five sessions, and the supplied news does not document order weakness, capex cancellations, or funding stress."
+    ],
+    "change": {
+      "previous_score": 49,
+      "delta": -1,
+      "explanation": "The score edges down from 49 to 48. Broad five-session gains and strong reported growth modestly reduce near-term repricing concern, but high volatility and the lack of verified buyer returns or financing evidence keep the assessment in the same band. Equity repricing remains the more plausible risk than a material capex slowdown."
+    },
+    "data_quality": {
+      "state": "complete",
+      "market_data_complete": true,
+      "fetched_articles": 1,
+      "fresh_articles": 1,
+      "freshness_window_hours": 48
+    },
+    "model": {
+      "requested": "~openai/gpt-latest",
+      "resolved": "openai/gpt-6.2-sol"
+    },
+    "metrics": {
+      "NVDA_price": 141.44,
+      "NVDA_5d_return_pct": 14.42,
+      "NVDA_20d_return_pct": "N/A",
+      "NVDA_realized_vol_20d_pct": 71.35,
+      "NVDA_pe_ratio": 14.493017,
+      "NVDA_forward_pe": 8.117344,
+      "NVDA_revenue_growth": 1.032,
+      "NVDA_peg_ratio": 0.16,
+      "MSFT_price": 458.76,
+      "MSFT_5d_return_pct": 7.14,
+      "MSFT_20d_return_pct": "N/A",
+      "MSFT_realized_vol_20d_pct": 39.05,
+      "MSFT_pe_ratio": 23.951462,
+      "MSFT_forward_pe": 18.960278,
+      "MSFT_revenue_growth": 0.188,
+      "MSFT_peg_ratio": 1.45,
+      "GOOGL_price": 290.16,
+      "GOOGL_5d_return_pct": 8.84,
+      "GOOGL_20d_return_pct": "N/A",
+      "GOOGL_realized_vol_20d_pct": 42.44,
+      "GOOGL_pe_ratio": 14.998448,
+      "GOOGL_forward_pe": 18.827944,
+      "GOOGL_revenue_growth": 0.247,
+      "GOOGL_peg_ratio": 0.51,
+      "market_sentiment": "CONSTRUCTIVE",
+      "top_headline": "The AI Change Radar for governing your portfolio and scaling value",
+      "nvda_pe": "14.493017",
+      "revenue_growth": "1.032",
+      "peg_ratio": "0.16"
+    }
+  },
+  {
+    "schema_version": 2,
+    "methodology_version": "canary-opinion-v3",
+    "date": "2026-12-24T02:13:20.817806+00:00",
+    "score": 56,
+    "status": "YELLOW",
+    "confidence": "MEDIUM",
+    "thesis": "YELLOW — Elevated fragility over the next 6–12 months. A 20% AI-sector equity drawdown remains more plausible than a material slowdown in AI infrastructure spending, but shrinking hyperscaler cash-flow cushions make a spending slowdown a more credible risk. Strong supplier growth and positive trailing-year free cash flow argue against an imminent systemic bust.",
+    "reasoning": "The main vulnerability is the gap between infrastructure spending and the cash flows that support it, not obviously stretched multiples across the three bellwethers. Reported forward P/Es are about 8.5x for Nvidia and 19x for Microsoft and Alphabet, but those multiples offer less protection if earnings estimates fall. Nvidia's 103.2% year-over-year quarterly revenue growth signals strong realized hardware demand, not necessarily durable end-user economics. The reported four-hyperscaler cash-flow figures cover total capital spending rather than AI alone, but they show that the companies driving the buildout have less room to absorb another spending surge. Enterprise reporting points to broad adoption but uneven returns, with limited direct evidence on monetization or financing structures. Five-session gains of 8.7% to 13.2% across the three stocks contrast with caution in the news and a reported export-related Nvidia selloff. With 20-session returns unavailable, the rally does not establish a durable trend.",
+    "risk_factors": [
+      "Microsoft, Alphabet, Meta and Amazon reportedly spent 115% of operating cash flow on capex in the September quarter, leaving a combined $26 billion free-cash-flow deficit. Over the trailing year, capex grew 87% versus 26% for operating cash flow, narrowing the cushion for self-funded expansion.",
+      "Enterprise adoption is not proof of broad, repeatable ROI. The cited survey found that 48% of respondents saw only pockets of ROI, and the reporting points to weak cost accountability.",
+      "Spending is concentrated among a few buyers, so a capex or guidance cut at one major hyperscaler could ripple through suppliers. Nvidia's 70.1% annualized realized volatility and reported export-related drop illustrate its sensitivity to shocks."
+    ],
+    "stabilizing_factors": [
+      "The four hyperscalers reportedly still generated about $61 billion in combined trailing-year free cash flow. One deficit quarter does not establish persistent reliance on external financing, and the supplied evidence does not demonstrate circular vendor financing.",
+      "Quarterly revenue grew 103.2% at Nvidia, 18.8% at Microsoft and 24.7% at Alphabet. The supplied evidence does not show broad order cancellations or deteriorating hardware demand.",
+      "Reported multiples do not show uniformly stretched valuations, and the broad five-session rebound argues against reading the export-related selloff as evidence of sector-wide contagion."
+    ],
+    "change": {
+      "previous_score": 48,
+      "delta": 8,
+      "explanation": "Up 8 points from 48. The prior assessment emphasized equity sensitivity to a guidance miss; today's reported quarterly cash-flow deficit and rising share of operating cash absorbed by capex add a more concrete reason buyers might moderate spending. Positive trailing-year free cash flow and strong supplier growth keep the assessment in Yellow."
+    },
+    "data_quality": {
+      "state": "complete",
+      "market_data_complete": true,
+      "fetched_articles": 4,
+      "fresh_articles": 4,
+      "freshness_window_hours": 48
+    },
+    "model": {
+      "requested": "~openai/gpt-latest",
+      "resolved": "openai/gpt-6.2-sol"
+    },
+    "metrics": {
+      "NVDA_price": 134.93,
+      "NVDA_5d_return_pct": 13.18,
+      "NVDA_20d_return_pct": "N/A",
+      "NVDA_realized_vol_20d_pct": 70.14,
+      "NVDA_pe_ratio": 15.856981,
+      "NVDA_forward_pe": 8.471084,
+      "NVDA_revenue_growth": 1.032,
+      "NVDA_peg_ratio": 0.16,
+      "MSFT_price": 458.91,
+      "MSFT_5d_return_pct": 8.67,
+      "MSFT_20d_return_pct": "N/A",
+      "MSFT_realized_vol_20d_pct": 38.86,
+      "MSFT_pe_ratio": 24.01931,
+      "MSFT_forward_pe": 19.013987,
+      "MSFT_revenue_growth": 0.188,
+      "MSFT_peg_ratio": 1.45,
+      "GOOGL_price": 289.92,
+      "GOOGL_5d_return_pct": 10.42,
+      "GOOGL_20d_return_pct": "N/A",
+      "GOOGL_realized_vol_20d_pct": 42.18,
+      "GOOGL_pe_ratio": 15.129118,
+      "GOOGL_forward_pe": 18.712835,
+      "GOOGL_revenue_growth": 0.247,
+      "GOOGL_peg_ratio": 0.51,
+      "market_sentiment": "MIXED",
+      "top_headline": "Is AI A Bubble? Ask Microsoft, Alphabet, Meta, Amazon",
+      "nvda_pe": "15.856981",
+      "revenue_growth": "1.032",
+      "peg_ratio": "0.16"
+    }
+  },
+  {
+    "schema_version": 2,
+    "methodology_version": "canary-opinion-v3",
+    "date": "2026-12-25T02:09:10.061515+00:00",
+    "score": 57,
+    "status": "YELLOW",
+    "confidence": "MEDIUM",
+    "thesis": "YELLOW — Elevated fragility over the next 6–12 months. A sector equity drawdown of 20% or more looks more plausible than a material slowdown in AI infrastructure spending. Strong supplier growth and undemanding headline multiples argue against an imminent systemic bust, but spending commitments remain ahead of verified enterprise returns.",
+    "reasoning": "The valuation snapshot does not show obvious excess in the three bellwethers: Nvidia trades at 8.5× forward earnings, and Microsoft and Alphabet trade near 19×. Those multiples are only as reassuring as the earnings estimates behind them. Nvidia's 103.2% year-over-year revenue growth is a strong indicator of realized supplier demand, not proof of durable end-user returns. All three stocks rose 8.8% to 14.2% over five sessions, but Nvidia's 71.2% annualized realized volatility and the absence of 20-session returns limit what that rally establishes. The rally and the financing-heavy news coverage point in different directions, making sentiment mixed. Confidence is medium because the public fundamentals support the directional assessment, while financing exposure, enterprise returns, and forward hardware demand are less directly documented.",
+    "risk_factors": [
+      "Yahoo Finance cites Saxo's estimate of $734 billion in combined fiscal 2026 capex across five hyperscalers and its projection of negative $154 billion in fiscal 2027 free cash flow. These are estimates, not realized outcomes, and the capex figure is not AI-only, but they flag a potential squeeze on spending flexibility.",
+      "Reported reliance on borrowing and special-purpose vehicles raises financing sensitivity as rates rise. The evidence does not establish widespread circular vendor financing or a funding freeze.",
+      "Forbes cites broad enterprise adoption alongside a survey in which 48% of businesses reported only pockets of ROI. Usage can grow without generating enough incremental cash flow to justify the infrastructure build-out.",
+      "Spending is concentrated among a handful of hyperscalers. A budget or guidance cut by a major buyer could hit supplier earnings expectations and sector valuations before aggregate capex materially slows."
+    ],
+    "stabilizing_factors": [
+      "Nvidia's reported 103.2% quarterly year-over-year revenue growth supports current hardware demand. The supplied evidence does not show order cancellations, inventory buildup, or shorter lead times.",
+      "Microsoft and Alphabet reported companywide revenue growth of 18.8% and 24.7%, respectively. That strength provides a cushion, although it does not isolate AI profitability.",
+      "Broad enterprise adoption supports continued demand, and the reported forward multiples do not by themselves indicate speculative excess."
+    ],
+    "change": {
+      "previous_score": 56,
+      "delta": 1,
+      "explanation": "Up one point from 56. Today's reports on borrowing and special-purpose vehicles, together with higher-rate expectations and the projected hyperscaler cash-flow squeeze, sharpen the financing risk. Strong supplier growth, modest snapshot multiples, and no direct evidence of order deterioration keep the change small."
+    },
+    "data_quality": {
+      "state": "complete",
+      "market_data_complete": true,
+      "fetched_articles": 4,
+      "fresh_articles": 4,
+      "freshness_window_hours": 48
+    },
+    "model": {
+      "requested": "~openai/gpt-latest",
+      "resolved": "openai/gpt-6.2-sol"
+    },
+    "metrics": {
+      "NVDA_price": 140.81,
+      "NVDA_5d_return_pct": 14.22,
+      "NVDA_20d_return_pct": "N/A",
+      "NVDA_realized_vol_20d_pct": 71.21,
+      "NVDA_pe_ratio": 15.234157,
+      "NVDA_forward_pe": 8.523114,
+      "NVDA_revenue_growth": 1.032,
+      "NVDA_peg_ratio": 0.16,
+      "MSFT_price": 460.21,
+      "MSFT_5d_return_pct": 8.98,
+      "MSFT_20d_return_pct": "N/A",
+      "MSFT_realized_vol_20d_pct": 38.79,
+      "MSFT_pe_ratio": 24.354385,
+      "MSFT_forward_pe": 19.2601,
+      "MSFT_revenue_growth": 0.188,
+      "MSFT_peg_ratio": 1.45,
+      "GOOGL_price": 289.42,
+      "GOOGL_5d_return_pct": 8.8,
+      "GOOGL_20d_return_pct": "N/A",
+      "GOOGL_realized_vol_20d_pct": 41.24,
+      "GOOGL_pe_ratio": 15.153131,
+      "GOOGL_forward_pe": 19.02212,
+      "GOOGL_revenue_growth": 0.247,
+      "GOOGL_peg_ratio": 0.51,
+      "market_sentiment": "MIXED",
+      "top_headline": "Gary Gensler Calls AI Boom A ‘Bubble,’ Sees Capex Cresting By 2028",
+      "nvda_pe": "15.234157",
+      "revenue_growth": "1.032",
+      "peg_ratio": "0.16"
+    }
   }
 ]
