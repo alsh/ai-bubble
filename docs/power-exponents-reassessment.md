@@ -1,6 +1,6 @@
 # Power exponents: reassessment (2026-12-20)
 
-**Status:** decided 2026-12-22: panel removed (option A); the PSY/GSADF replacement (option C) failed null calibration, see [psy-gsadf-spike.md](psy-gsadf-spike.md). **Data:** `data/power_exponents.json` as of session 2026-12-18 (120 points per instrument, 2026-07-01 → 2026-12-18), methodology `power-exponents-dfa1-hill-v2`.
+**Status:** decided 2026-12-22: panel removed (option A); the PSY/GSADF replacement (option C) was not adopted because its episode dating failed null calibration, see [psy-gsadf-spike.md](psy-gsadf-spike.md). **Data:** `data/power_exponents.json` as of session 2026-12-18 (120 points per instrument, 2026-07-01 → 2026-12-18), methodology `power-exponents-dfa1-hill-v2`.
 
 ## TL;DR
 
