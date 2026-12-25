@@ -361,7 +361,7 @@ class TestMarketCollection(unittest.TestCase):
     def test_import_succeeds_when_optional_packages_are_blocked(self):
         source_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "src"))
         script = r'''import sys
-blocked = ("openai", "numpy", "feedparser", "trafilatura", "yfinance", "fake_useragent", "power_exponents")
+blocked = ("openai", "numpy", "feedparser", "trafilatura", "yfinance", "fake_useragent")
 for name in blocked:
     sys.modules[name] = None
 sys.path.insert(0, sys.argv[1])
@@ -385,11 +385,10 @@ class TestDashboardArtifact(unittest.TestCase):
                        "parseHistoryPayload", "RECOVERED NON-FINITE VALUES", "Number.isFinite",
                        "data/status_history/index.json", "onClick", "show-current", "pointHitRadius",
                        "HISTORY_WINDOW_SIZE", "history-window-label", "history-older", "history-newer",
-                       "power-exponents-panel", "power-exponents-status", "power-instrument",
-                       "power-h-chart", "power-alpha-chart", "power-range-30", "power-range-120",
-                       "docs/power-exponents.md", "spanGaps:false", "Experimental"):
+                       ):
             self.assertIn(marker, dashboard)
         self.assertNotIn("slice(-30)", dashboard)
+        self.assertNotIn("power_exponents.json", dashboard)
         legacy = fixture("legacy_history.json")
         v2 = agent.build_version2_entry({**VALID_OPINION, "_resolved_model": "fixture/v1"},
                                          {"NVDA_price": 1}, [{"title": "<script>"}], legacy)
@@ -571,17 +570,6 @@ class TestProvenanceAndPersistence(unittest.TestCase):
             with open(path) as handle:
                 self.assertEqual(handle.read(), original)
             self.assertEqual(os.listdir(directory), ["history.json"])
-
-
-class TestOptionalPowerExponentIntegration(unittest.TestCase):
-    @patch("agent.power_exponents.publish_power_exponents")
-    def test_enabled_collection_uses_separate_artifact_and_failure_isolated(self, publish):
-        publish.return_value = {"generated_at_utc": "2025-01-01T22:00:00Z"}
-        self.assertTrue(agent.update_power_exponent_diagnostics())
-        publish.assert_called_once_with(
-            agent.POWER_EXPONENTS_PATH, enrich_artifact=agent.add_power_exponent_interpretations)
-        publish.side_effect = OSError("test write failure")
-        self.assertFalse(agent.update_power_exponent_diagnostics())
 
 
 if __name__ == "__main__":

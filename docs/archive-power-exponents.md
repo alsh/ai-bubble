@@ -1,4 +1,6 @@
-# Power exponents (experimental)
+# Power exponents (experimental) — ARCHIVED
+
+> **Retired December 2026.** This panel and its code were removed. Its readings were indistinguishable from iid and GARCH null models; see [power-exponents-reassessment.md](power-exponents-reassessment.md). This document is kept as the methodology record. The code is in git history (`src/power_exponents.py` before the removal commit).
 
 This panel shows **descriptive market measurements**. They are not crash predictors, probabilities, measures of trader synchronization, or investment advice. They do not affect The Canary's editorial score or its editorial LLM prompt.
 

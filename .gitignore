@@ -12,3 +12,4 @@ __pycache__/
 install_log.txt
 *.log
 openspec/
+research/output/cache/

@@ -49,12 +49,6 @@ except ImportError:  # Keep offline validation and persistence tests runnable wi
         def __init__(self, *_args, **_kwargs):
             raise RuntimeError("openai package is required for LLM requests")
 
-power_exponents: Any = None
-try:
-    import power_exponents as power_exponents
-except ImportError:  # Experimental diagnostics require NumPy and are optional to the agent.
-    pass
-
 OPENROUTER_API_KEY = os.environ.get("OPENROUTER_API_KEY")
 DATA_DIR = "data/status_history"
 LEGACY_DATA_FILE = "data/status_history.json"
@@ -73,7 +67,6 @@ MAX_OUTPUT_TOKENS = 2_000
 ARTICLE_FRESHNESS_HOURS = 48
 MAX_NEWS_ITEMS = 6
 MAX_ARTICLE_CHARS = 2_500
-POWER_EXPONENTS_PATH = "data/power_exponents.json"
 CONFIDENCE_VALUES = {"LOW", "MEDIUM", "HIGH"}
 SENTIMENT_VALUES = {"BEARISH", "CAUTIOUS", "MIXED", "CONSTRUCTIVE", "EUPHORIC"}
 
@@ -884,139 +877,6 @@ def update_history(entry, path=DATA_DIR):
     print(f"Updated {month_path} with new entry.")
 
 
-POWER_INTERPRETATION_VERSION = "power-exponents-interpretation-v2"
-POWER_INTERPRETATION_MAX_WORDS = 180
-POWER_INTERPRETATION_MAX_CHARS = 2_400
-_POWER_INTERPRETATION_SIGNAL_FIELDS = (
-    "date", "h", "h_r_squared", "h_status", "h_short", "h_long", "h_abs",
-    "h_abs_r_squared", "h_delta_1", "h_delta_5", "h_baseline_z", "alpha",
-    "alpha_se", "alpha_status", "alpha_k", "alpha_x_min",
-)
-POWER_INTERPRETATION_INSTRUCTIONS = """Explain experimental market diagnostics to a general reader.
-Use only the supplied computed data for this one instrument. Do not use news,
-external knowledge of recent events, other instruments, or an editorial score.
-Write 90–150 words in clear, short sentences, in at most three short paragraphs.
-Return plain JSON with one field: {"explanation": "plain text"}. No Markdown or HTML.
-Explain the latest DFA H relative to the ideal independent finite-variance
-returns reference H=0.5, and R² as fit quality over the supplied scales only.
-When h_r_squared < 0.85, or h_short (scales 8–20) and h_long (scales 25–63)
-diverge materially, say the single straight-line exponent fits poorly across
-scales 8–63; this may reflect crossover or a transient volatility shift, not one
-clean scaling law. Describe h_abs (DFA-1 of |r_t|) as a volatility-clustering
-contrast: signed returns may sit near 0.5 while return magnitudes show stronger
-persistence; this is descriptive, not tradable predictability.
-Describe the 1/5-observation H changes and prior-only standardized deviation
-when available; overlapping windows make this deviation NOT a significance test.
-Explain Hill alpha: lower estimates suggest heavier fitted absolute-return tails,
-higher estimates suggest thinner fitted tails, conditional on a suitable tail model.
-Use the actual separate DFA/Hill window lengths, tail count k, x_min (absolute
-log-return units; multiply by 100 only when describing percent log returns),
-alpha_se (alpha / sqrt(k), an idealized i.i.d. reference standard error), and
-5%/15% cutoff sensitivity when useful. alpha_se understates uncertainty under
-dependent returns, and cutoff sensitivity is NOT a confidence interval. An
-unchanged alpha on consecutive days is normal if new returns do not enter the
-top k extremes of the 1,000-return (~4-year) window; these order-statistic plateaus
-are not evidence that the market is static.
-Briefly describe the supplied recent H/alpha trajectory using dates and values.
-Distinguish null/unavailable estimates from zero; do not invent missing results.
-Do not call rounded H=0.500 an exact or proven memoryless random walk.
-Do not claim persistence, mean reversion, clean Brownian scaling, finite/infinite
-market variance, structural breaks, trader herding, or market safety is established.
-No crash forecasts, probabilities, danger/herding thresholds, phase-transition
-warnings, trading advice, or claims that high R² confirms a regime.
-Do not infer specific daily moves or causes of Hill steps from exponent history:
-rolling-window entry/exit and threshold changes can both affect the estimate.
-Keep the explanation at or below 180 words and 2,400 characters. End with a brief
-reminder that these are uncertain descriptive estimates, not a crash forecast.
-Do not give an all-clear or claim extreme events are absent.
-"""
-
-
-def _compact_recent_point(point):
-    """Project historical diagnostics to their signal fields, excluding repeated detail."""
-    if not isinstance(point, dict):
-        return point
-    return {key: point[key] for key in _POWER_INTERPRETATION_SIGNAL_FIELDS if key in point}
-
-
-def explain_power_exponents(artifact, symbol, instrument):
-    """Make one bounded, separate model request using derived diagnostics only."""
-    if not OPENROUTER_API_KEY:
-        raise ValueError("OPENROUTER_API_KEY environment variable is not set.")
-    points = instrument["points"][-30:]
-    evidence = {
-        "symbol": symbol, "session_date": instrument["last_session"],
-        "methodology_version": artifact.get("methodology_version"),
-        "settings": artifact.get("settings", {}),
-        "history_type": instrument.get("history_type"),
-        "gap_warning": instrument.get("gap_warning"),
-        "latest": points[-1], "recent_points": [_compact_recent_point(point) for point in points],
-    }
-    model = requested_model()
-    # No retry loop: at most one extra request per eligible instrument per run.
-    client: Any = OpenAI(base_url="https://openrouter.ai/api/v1", api_key=OPENROUTER_API_KEY,
-                         timeout=60.0, max_retries=0)
-    completion = client.chat.completions.create(
-        model=model,
-        messages=[{"role": "system", "content": POWER_INTERPRETATION_INSTRUCTIONS},
-                  {"role": "user", "content": json.dumps(evidence, allow_nan=False)}],
-        response_format={"type": "json_object"}, max_tokens=1_200,
-    )
-    choice = completion.choices[0]
-    if choice.finish_reason != "stop":
-        raise ValueError("interpretation response did not finish normally")
-    payload = json.loads(choice.message.content,
-                         parse_constant=_reject_non_standard_json_constant)
-    if not isinstance(payload, dict):
-        raise ValueError("interpretation response must be an object")
-    explanation = _nonempty_string(payload.get("explanation"), "explanation")
-    if len(explanation) > POWER_INTERPRETATION_MAX_CHARS or len(explanation.split()) > POWER_INTERPRETATION_MAX_WORDS:
-        raise ValueError("interpretation response is too long")
-    resolved = _nonempty_string(getattr(completion, "model", None), "resolved model")
-    return {
-        "status": "available", "text": explanation,
-        "session_date": instrument["last_session"],
-        "history_start": points[0]["date"], "history_end": points[-1]["date"],
-        "observation_count": len(points),
-        "generated_at_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(),
-        "methodology_version": POWER_INTERPRETATION_VERSION,
-        "estimator_version": artifact.get("methodology_version"),
-        "requested_model": model, "resolved_model": resolved,
-    }
-
-
-def add_power_exponent_interpretations(artifact):
-    """Isolate instrument failures; never relabel retained stale text as current."""
-    for symbol in power_exponents.INSTRUMENTS:
-        instrument = artifact.get("instruments", {}).get(symbol)
-        if not isinstance(instrument, dict) or instrument.get("status") != "available":
-            continue
-        points = instrument.get("points", [])
-        if (not points or points[-1].get("date") != instrument.get("last_session")
-                or not any(_is_finite_number(points[-1].get(key)) for key in ("h", "alpha"))):
-            instrument["interpretation"] = {"status": "unavailable"}
-            continue
-        try:
-            instrument["interpretation"] = explain_power_exponents(artifact, symbol, instrument)
-        except Exception:
-            # Do not publish provider errors, response bodies, or an old session's text.
-            print(f"Warning: power-exponent interpretation unavailable for {symbol}.")
-            instrument["interpretation"] = {"status": "unavailable"}
-
-
-def update_power_exponent_diagnostics():
-    """Publish optional diagnostics without making them a requirement for the opinion run."""
-    try:
-        artifact = power_exponents.publish_power_exponents(
-            POWER_EXPONENTS_PATH, enrich_artifact=add_power_exponent_interpretations)
-        print("Published experimental power-exponent history through "
-              f"{artifact['generated_at_utc']}.")
-        return True
-    except Exception as exc:
-        print(f"Warning: power-exponent collection/publication failed: {exc}")
-        return False
-
-
 def main():
     history = load_history()
     market_data = _clean_market_data(get_market_data())
@@ -1031,7 +891,6 @@ def main():
     opinion = analyze_market_status(market_data, news_items, history)
     entry = build_version2_entry(opinion, market_data, news_items, history)
     update_history(entry)
-    update_power_exponent_diagnostics()
 
 
 if __name__ == "__main__":
