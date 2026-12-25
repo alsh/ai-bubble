@@ -1606,5 +1606,73 @@
       "revenue_growth": "1.032",
       "peg_ratio": "0.16"
     }
+  },
+  {
+    "schema_version": 2,
+    "methodology_version": "canary-opinion-v3",
+    "date": "2026-12-25T02:09:10.061515+00:00",
+    "score": 57,
+    "status": "YELLOW",
+    "confidence": "MEDIUM",
+    "thesis": "YELLOW — Elevated fragility over the next 6–12 months. A sector equity drawdown of 20% or more looks more plausible than a material slowdown in AI infrastructure spending. Strong supplier growth and undemanding headline multiples argue against an imminent systemic bust, but spending commitments remain ahead of verified enterprise returns.",
+    "reasoning": "The valuation snapshot does not show obvious excess in the three bellwethers: Nvidia trades at 8.5× forward earnings, and Microsoft and Alphabet trade near 19×. Those multiples are only as reassuring as the earnings estimates behind them. Nvidia's 103.2% year-over-year revenue growth is a strong indicator of realized supplier demand, not proof of durable end-user returns. All three stocks rose 8.8% to 14.2% over five sessions, but Nvidia's 71.2% annualized realized volatility and the absence of 20-session returns limit what that rally establishes. The rally and the financing-heavy news coverage point in different directions, making sentiment mixed. Confidence is medium because the public fundamentals support the directional assessment, while financing exposure, enterprise returns, and forward hardware demand are less directly documented.",
+    "risk_factors": [
+      "Yahoo Finance cites Saxo's estimate of $734 billion in combined fiscal 2026 capex across five hyperscalers and its projection of negative $154 billion in fiscal 2027 free cash flow. These are estimates, not realized outcomes, and the capex figure is not AI-only, but they flag a potential squeeze on spending flexibility.",
+      "Reported reliance on borrowing and special-purpose vehicles raises financing sensitivity as rates rise. The evidence does not establish widespread circular vendor financing or a funding freeze.",
+      "Forbes cites broad enterprise adoption alongside a survey in which 48% of businesses reported only pockets of ROI. Usage can grow without generating enough incremental cash flow to justify the infrastructure build-out.",
+      "Spending is concentrated among a handful of hyperscalers. A budget or guidance cut by a major buyer could hit supplier earnings expectations and sector valuations before aggregate capex materially slows."
+    ],
+    "stabilizing_factors": [
+      "Nvidia's reported 103.2% quarterly year-over-year revenue growth supports current hardware demand. The supplied evidence does not show order cancellations, inventory buildup, or shorter lead times.",
+      "Microsoft and Alphabet reported companywide revenue growth of 18.8% and 24.7%, respectively. That strength provides a cushion, although it does not isolate AI profitability.",
+      "Broad enterprise adoption supports continued demand, and the reported forward multiples do not by themselves indicate speculative excess."
+    ],
+    "change": {
+      "previous_score": 56,
+      "delta": 1,
+      "explanation": "Up one point from 56. Today's reports on borrowing and special-purpose vehicles, together with higher-rate expectations and the projected hyperscaler cash-flow squeeze, sharpen the financing risk. Strong supplier growth, modest snapshot multiples, and no direct evidence of order deterioration keep the change small."
+    },
+    "data_quality": {
+      "state": "complete",
+      "market_data_complete": true,
+      "fetched_articles": 4,
+      "fresh_articles": 4,
+      "freshness_window_hours": 48
+    },
+    "model": {
+      "requested": "~openai/gpt-latest",
+      "resolved": "openai/gpt-6.2-sol"
+    },
+    "metrics": {
+      "NVDA_price": 140.81,
+      "NVDA_5d_return_pct": 14.22,
+      "NVDA_20d_return_pct": "N/A",
+      "NVDA_realized_vol_20d_pct": 71.21,
+      "NVDA_pe_ratio": 15.234157,
+      "NVDA_forward_pe": 8.523114,
+      "NVDA_revenue_growth": 1.032,
+      "NVDA_peg_ratio": 0.16,
+      "MSFT_price": 460.21,
+      "MSFT_5d_return_pct": 8.98,
+      "MSFT_20d_return_pct": "N/A",
+      "MSFT_realized_vol_20d_pct": 38.79,
+      "MSFT_pe_ratio": 24.354385,
+      "MSFT_forward_pe": 19.2601,
+      "MSFT_revenue_growth": 0.188,
+      "MSFT_peg_ratio": 1.45,
+      "GOOGL_price": 289.42,
+      "GOOGL_5d_return_pct": 8.8,
+      "GOOGL_20d_return_pct": "N/A",
+      "GOOGL_realized_vol_20d_pct": 41.24,
+      "GOOGL_pe_ratio": 15.153131,
+      "GOOGL_forward_pe": 19.02212,
+      "GOOGL_revenue_growth": 0.247,
+      "GOOGL_peg_ratio": 0.51,
+      "market_sentiment": "MIXED",
+      "top_headline": "Gary Gensler Calls AI Boom A ‘Bubble,’ Sees Capex Cresting By 2028",
+      "nvda_pe": "15.234157",
+      "revenue_growth": "1.032",
+      "peg_ratio": "0.16"
+    }
   }
 ]
