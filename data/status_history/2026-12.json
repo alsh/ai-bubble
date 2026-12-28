@@ -1808,5 +1808,72 @@
       "revenue_growth": "1.032",
       "peg_ratio": "0.16"
     }
+  },
+  {
+    "schema_version": 2,
+    "methodology_version": "canary-opinion-v3",
+    "date": "2026-12-28T01:56:30.742794+00:00",
+    "score": 48,
+    "status": "YELLOW",
+    "confidence": "MEDIUM",
+    "thesis": "YELLOW — Moderate fragility over the next 6–12 months. A sector equity drawdown of at least 20% is a more clearly supported risk than a material slowdown in AI infrastructure spending. Strong supplier growth and modest reported multiples provide a cushion, but enterprise returns are harder to verify and concentrated earnings expectations leave the sector exposed to a guidance miss.",
+    "reasoning": "The reported forward P/Es of 8.5x for Nvidia and roughly 19x for Microsoft and Alphabet do not point to broad multiple excess, though they depend on earnings estimates holding up. Nvidia's 103.2% year-over-year revenue growth supports a strong hardware-demand backdrop, but it is backward-looking and does not establish that new orders are accelerating. The Dataiku survey is the only news source: 63% of respondents said AI exceeded expectations, mostly on productivity, while 62% said disclosing actual ROI could damage their credibility with stakeholders. That gap makes it harder to judge whether enterprise gains justify the investment, but it does not establish negative ROI. The snapshot does not show how incremental capex is financed or whether commitments are being deferred. All three stocks rebounded over five sessions, but Nvidia and Microsoft remained down nearly 5% over 20 sessions while Alphabet gained 7.3%, leaving the market tone mixed.",
+    "risk_factors": [
+      "The sector's reliance on a few chip and cloud leaders means a guidance miss or spending reassessment at one major company could trigger a broader repricing.",
+      "Enterprise productivity gains do not necessarily translate into cash returns after running costs and stalled projects; the survey highlights limited visibility into those costs.",
+      "Nvidia's 69.4% annualized 20-session realized volatility shows how sharply the stock has been moving, even after the recent rebound."
+    ],
+    "stabilizing_factors": [
+      "Nvidia's reported revenue more than doubled year over year, while Microsoft and Alphabet grew revenue by 18.8% and 24.7%, respectively.",
+      "Reported valuation multiples do not show broad excess across the three companies, and all three stocks gained over the latest five sessions.",
+      "Most surveyed decision-makers reported better-than-expected AI outcomes, and the supplied evidence shows no confirmed break in hardware demand or wave of capex cancellations."
+    ],
+    "change": {
+      "previous_score": 47,
+      "delta": 1,
+      "explanation": "Up one point from 47, with no change in band or core thesis. The survey sharpens the distinction between reported productivity gains and verifiable financial returns. Strong revenue growth, the five-session rebound and no direct evidence of a capex pullback keep the increase small."
+    },
+    "data_quality": {
+      "state": "degraded",
+      "market_data_complete": true,
+      "fetched_articles": 1,
+      "fresh_articles": 0,
+      "freshness_window_hours": 48
+    },
+    "model": {
+      "requested": "~openai/gpt-latest",
+      "resolved": "openai/gpt-6.2-sol"
+    },
+    "metrics": {
+      "NVDA_price": 141.83,
+      "NVDA_5d_return_pct": 2.95,
+      "NVDA_20d_return_pct": -4.85,
+      "NVDA_realized_vol_20d_pct": 69.41,
+      "NVDA_pe_ratio": 15.234157,
+      "NVDA_forward_pe": 8.523114,
+      "NVDA_revenue_growth": 1.032,
+      "NVDA_peg_ratio": 0.16,
+      "MSFT_price": 466.63,
+      "MSFT_5d_return_pct": 6.25,
+      "MSFT_20d_return_pct": -4.76,
+      "MSFT_realized_vol_20d_pct": 38.24,
+      "MSFT_pe_ratio": 24.354385,
+      "MSFT_forward_pe": 19.222055,
+      "MSFT_revenue_growth": 0.188,
+      "MSFT_peg_ratio": 1.48,
+      "GOOGL_price": 292.91,
+      "GOOGL_5d_return_pct": 4.64,
+      "GOOGL_20d_return_pct": 7.34,
+      "GOOGL_realized_vol_20d_pct": 40.26,
+      "GOOGL_pe_ratio": 15.311553,
+      "GOOGL_forward_pe": 18.938486,
+      "GOOGL_revenue_growth": 0.247,
+      "GOOGL_peg_ratio": 0.51,
+      "market_sentiment": "MIXED",
+      "top_headline": "62% of AI leaders are afraid to reveal ROI numbers to investors – here’s why",
+      "nvda_pe": "15.234157",
+      "revenue_growth": "1.032",
+      "peg_ratio": "0.16"
+    }
   }
 ]
