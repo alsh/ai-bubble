@@ -1875,5 +1875,72 @@
       "revenue_growth": "1.032",
       "peg_ratio": "0.16"
     }
+  },
+  {
+    "schema_version": 2,
+    "methodology_version": "canary-opinion-v3",
+    "date": "2026-12-29T04:07:37.234910+00:00",
+    "score": 47,
+    "status": "YELLOW",
+    "confidence": "MEDIUM",
+    "thesis": "YELLOW — Moderate fragility over the next 6–12 months. The evidence points more clearly to vulnerability to a sector equity drawdown of 20% or more than to a material slowdown in AI infrastructure spending. Strong supplier growth and modest reported multiples provide a cushion, but concentrated earnings expectations leave equities exposed to a guidance miss before enterprise returns are broadly verified.",
+    "reasoning": "All three stocks rose over five sessions, supporting a constructive market tone, though unavailable 20-session returns prevent a broader trend assessment. Reported forward P/Es of 8.5x for NVDA, 19.1x for MSFT and 18.8x for GOOGL do not show obvious valuation excess across these peers. NVDA's 103.2% year-over-year quarterly revenue growth supports the case for strong current hardware demand, but it does not establish future order durability. The Mint report describes productivity and revenue gains among surveyed Indian organizations, while roughly half cite legacy systems and fragmented data as major barriers to scaling. That helps explain why adoption may not translate into returns fast enough to validate infrastructure spending, but it does not establish poor returns globally. The snapshot does not directly show capex efficiency, funding sources, order cancellations or softening hardware lead times, so it provides less support for a spending slowdown than for equity repricing.",
+    "risk_factors": [
+      "Concentrated exposure to a leading accelerator supplier and a handful of hyperscalers can amplify a guidance miss or a shift in spending plans.",
+      "NVDA's 70.93% annualized realized volatility signals substantial price sensitivity despite its positive five-session return.",
+      "Enterprise integration barriers could delay monetization relative to infrastructure spending. The available evidence does not establish how much spending is supported by end-user returns or how it is financed."
+    ],
+    "stabilizing_factors": [
+      "NVDA's 103.2% year-over-year quarterly revenue growth and double-digit growth at MSFT and GOOGL provide a fundamental cushion.",
+      "Reported peer multiples do not show broad valuation excess, and all three stocks gained over five sessions.",
+      "The adoption report cites some realized productivity and revenue benefits, while the supplied evidence contains no direct sign of order cancellations or funding stress."
+    ],
+    "change": {
+      "previous_score": 48,
+      "delta": -1,
+      "explanation": "The score edges down one point from 48 to 47 and stays in the moderate-fragility band. Positive five-session returns across all three peers and modest reported multiples support a small reduction, not a change in thesis. The adoption report adds evidence of both realized gains and scaling barriers, without resolving whether enterprise returns can support infrastructure spending."
+    },
+    "data_quality": {
+      "state": "complete",
+      "market_data_complete": true,
+      "fetched_articles": 1,
+      "fresh_articles": 1,
+      "freshness_window_hours": 48
+    },
+    "model": {
+      "requested": "~openai/gpt-latest",
+      "resolved": "openai/gpt-6.2-sol"
+    },
+    "metrics": {
+      "NVDA_price": 141.85,
+      "NVDA_5d_return_pct": 0.45,
+      "NVDA_20d_return_pct": "N/A",
+      "NVDA_realized_vol_20d_pct": 70.93,
+      "NVDA_pe_ratio": 15.236305,
+      "NVDA_forward_pe": 8.524317,
+      "NVDA_revenue_growth": 1.032,
+      "NVDA_peg_ratio": 0.16,
+      "MSFT_price": 463.73,
+      "MSFT_5d_return_pct": 2.56,
+      "MSFT_20d_return_pct": "N/A",
+      "MSFT_realized_vol_20d_pct": 39.04,
+      "MSFT_pe_ratio": 24.203028,
+      "MSFT_forward_pe": 19.140402,
+      "MSFT_revenue_growth": 0.188,
+      "MSFT_peg_ratio": 1.48,
+      "GOOGL_price": 290.16,
+      "GOOGL_5d_return_pct": 2.72,
+      "GOOGL_20d_return_pct": "N/A",
+      "GOOGL_realized_vol_20d_pct": 32.35,
+      "GOOGL_pe_ratio": 15.151958,
+      "GOOGL_forward_pe": 18.760681,
+      "GOOGL_revenue_growth": 0.247,
+      "GOOGL_peg_ratio": 0.51,
+      "market_sentiment": "CONSTRUCTIVE",
+      "top_headline": "India's agentic AI paradox: Why being ahead of the curve isn't enough",
+      "nvda_pe": "15.236305",
+      "revenue_growth": "1.032",
+      "peg_ratio": "0.16"
+    }
   }
 ]
